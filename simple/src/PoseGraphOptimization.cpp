@@ -1,12 +1,15 @@
 #include "PoseGraphOptimization.hpp"
 
-PoseGraphOptimization::PoseGraphOptimization(std::ofstream& logFile, double keyframeMeterGap, double keyframeDegGap,
+PoseGraphOptimization::PoseGraphOptimization(std::ofstream& logFile, std::ofstream& loopFile, double keyframeMeterGap, double keyframeDegGap,
                                              double scDistThres, double scMaximumRadius,
                                              double relinearizeThreshold, double relinearizeSkip,
-                                             double filter_size, double mapVizFilterSize, double loopFitnessScoreThreshold, std::string saveDirectory)
+                                             double filter_size, double mapVizFilterSize, double loopFitnessScoreThreshold, std::string saveDirectory,
+                                             double loopNoise, int scNumRing, int scNumRadius)
     : logFile_(logFile),
+      loopFile_(loopFile),
       keyframeMeterGap_(keyframeMeterGap),
       loopFitnessScoreThreshold_(loopFitnessScoreThreshold),
+      loopNoise_(loopNoise),
       laserCloudFullRes(new pcl::PointCloud<PointType>()),
       laserCloudMapAfterPGO(new pcl::PointCloud<PointType>()),
       laserCloudMapPGO(new pcl::PointCloud<PointType>()) {
@@ -26,6 +29,7 @@ PoseGraphOptimization::PoseGraphOptimization(std::ofstream& logFile, double keyf
     // save directories 
 
     scManager.setLogFile(logFile_);
+    scManager.setLoopFile(loopFile_);
     pgKITTIformat_ = saveDirectory + "_pgo_poses.txt";
     odomKITTIformat_ = saveDirectory + "_odom_poses.txt";
     // // pgG2oSaveStream = std::fstream(save_directory + "singlesession_posegraph.g2o", std::fstream::out);
@@ -51,6 +55,7 @@ PoseGraphOptimization::PoseGraphOptimization(std::ofstream& logFile, double keyf
 
     scManager.setSCdistThres(scDistThres);
     scManager.setMaximumRadius(scMaximumRadius);
+    scManager.setSectorRingSize(scNumRing, scNumRadius);
 
     
     downSizeFilterScancontext.setLeafSize(filter_size, filter_size, filter_size);

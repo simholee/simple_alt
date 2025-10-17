@@ -31,7 +31,9 @@ int main(int argc, char* argv[]) {
     std::vector<std::vector<double> > poseEstimates(numScans, std::vector<double>(7));
     
     std::ofstream logFile;
+    std::ofstream loopFile;
     logFile.open(config.getOutputFileName() + "_log.txt", std::ios::out);
+    loopFile.open(config.getOutputFileName() + "_loops.txt", std::ios::out);
     
     // Start the timer.
     auto startReg = std::chrono::high_resolution_clock::now();
@@ -40,9 +42,10 @@ int main(int argc, char* argv[]) {
     PointCloud newScan(config.getVoxelSizeScan(), config.getMaxSensorRange(), config.getMinSensorRange(), config.getKitti());
     PointMap subMap(config.getVoxelSizeMap(), config.getMaxSensorRange());
     Register scanToMapRegister(config.getConvergenceTol(), config.getSigma());
-    PoseGraphOptimization pgo(logFile, config.getKeyframeMeterGap(), config.getKeyframeDegGap(), config.getScDistThres(), config.getScMaximumRadius(),
+    PoseGraphOptimization pgo(logFile, loopFile, config.getKeyframeMeterGap(), config.getKeyframeDegGap(), config.getScDistThres(), config.getScMaximumRadius(),
                               config.getRelinearizeThreshold(), config.getRelinearizeSkip(),config.getFilterSize(), config.getMapVizFilterSize(),
-                              config.getLoopFitnessScoreThreshold(), config.getOutputFileName());
+                              config.getLoopFitnessScoreThreshold(), config.getOutputFileName(), config.getLoopNoise(),
+                              config.getScNumRing(), config.getScNumSector());
     int scanIntervalLoopClosure = config.getScanIntervalLoopClosure();
     int scanIntervalPGO = config.getScanIntervalPGO();
     bool useLoopClosure = config.getUseLoopClosure();

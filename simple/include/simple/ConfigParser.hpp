@@ -123,6 +123,9 @@ class ConfigParser {
         double getFilterSize() const;
         double getMapVizFilterSize() const;
         double getLoopFitnessScoreThreshold() const;
+        double getLoopNoise() const;
+        int getScNumRing() const;
+        int getScNumSector() const;
         
     private:
         // The expected number of commandline arguments.
@@ -174,6 +177,9 @@ class ConfigParser {
         double filterSize_;
         double mapVizFilterSize_; // pose assignment every k frames 
         double loopFitnessScoreThreshold_; // user parameter but fixed low value is safe.
+        double loopNoise_;
+        double scNumRing_;
+        double scNumSector_;
 };
 
 #endif // CONFIGPARSER_H

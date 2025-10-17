@@ -72,10 +72,11 @@ class PoseGraphOptimization {
     public:
 
         // PoseGraphOptimization();
-        PoseGraphOptimization(std::ofstream& logFile, double keyframeMeterGap, double keyframeDegGap,
+        PoseGraphOptimization(std::ofstream& logFile, std::ofstream& loopFile, double keyframeMeterGap, double keyframeDegGap,
                               double scDistThres, double scMaximumRadius,
                               double relinearizeThreshold, double relinearizeSkip,
-                              double filter_size, double mapVizFilterSize, double loopFitnessScoreThreshold, std::string saveDirectory);
+                              double filter_size, double mapVizFilterSize, double loopFitnessScoreThreshold, std::string saveDirectory,
+                              double loopNoise, int scNumRing, int scNumRadius);
 
         ~PoseGraphOptimization() = default;
 
@@ -137,12 +138,14 @@ class PoseGraphOptimization {
 
     // private:
         std::ofstream &logFile_;
+        std::ofstream &loopFile_;
         
         double keyframeMeterGap_;
         double keyframeRadGap_;
         double translationAccumulated;
         double rotaionAccumulated;
         double loopFitnessScoreThreshold_;
+        double loopNoise_;
 
         bool isNowKeyFrame = false; 
 

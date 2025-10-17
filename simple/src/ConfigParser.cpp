@@ -1,4 +1,4 @@
-#include "ConfigParser.hpp"
+ #include "ConfigParser.hpp"
 
 ConfigParser::ConfigParser(int argc, char** argv) {
     if (argc != EXPECTED_ARGUMENT_COUNT) {
@@ -28,11 +28,15 @@ int ConfigParser::parseConfig() {
         keyframeDegGap_ = configFromYaml["keyframeDegGap"].as<double>();
         relinearizeThreshold_ = configFromYaml["relinearizeThreshold"].as<double>();
         relinearizeSkip_ = configFromYaml["relinearizeSkip"].as<double>();
-        scDistThres_ = configFromYaml["scDistThres"].as<double>();
-        scMaximumRadius_ = configFromYaml["scMaximumRadius"].as<double>(); 
         filterSize_ = configFromYaml["filterSize"].as<double>();
         mapVizFilterSize_ = configFromYaml["mapVizFilterSize"].as<double>();
         loopFitnessScoreThreshold_ = configFromYaml["loopFitnessScoreThreshold"].as<double>();
+        loopNoise_ = configFromYaml["loopNoise"].as<double>();
+
+        scDistThres_ = configFromYaml["scDistThres"].as<double>();
+        scMaximumRadius_ = configFromYaml["scMaximumRadius"].as<double>(); 
+        scNumRing_ = configFromYaml["scNumRing"].as<int>(); 
+        scNumSector_ = configFromYaml["scNumSector"].as<int>(); 
 
     } catch(const YAML::BadFile& e) {
         std::cerr << e.what() << std::endl;
@@ -126,4 +130,16 @@ double ConfigParser::getLoopFitnessScoreThreshold() const {
 
 bool ConfigParser::getUseLoopClosure() const {
     return useLoopClosure_;
+}
+
+double ConfigParser::getLoopNoise() const {
+    return loopNoise_;
+}
+
+int ConfigParser::getScNumSector() const {
+    return scNumSector_;
+}
+
+int ConfigParser::getScNumRing() const {
+    return scNumRing_;
 }

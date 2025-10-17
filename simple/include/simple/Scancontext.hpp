@@ -78,15 +78,17 @@ public:
     const Eigen::MatrixXd& getConstRefRecentSCD(void);
 
     void setLogFile(std::ofstream& logFile);
+    void setLoopFile(std::ofstream& loopFile);
 
 public:
+    std::ofstream* loopFile_ = nullptr;
     std::ofstream* logFile_ = nullptr;
 
     // hyper parameters ()
     const double LIDAR_HEIGHT = 2.0; // lidar height : add this for simply directly using lidar scan in the lidar local coord (not robot base coord) / if you use robot-coord-transformed lidar scans, just set this as 0.
 
-    const int    PC_NUM_RING = 20; // 20 in the original paper (IROS 18)
-    const int    PC_NUM_SECTOR = 60; // 60 in the original paper (IROS 18)
+    int    PC_NUM_RING = 20; // 20 in the original paper (IROS 18)
+    int    PC_NUM_SECTOR = 60; // 60 in the original paper (IROS 18)
     double PC_MAX_RADIUS = 80.0; // 80 meter max in the original paper (IROS 18)
     const double PC_UNIT_SECTORANGLE = 360.0 / double(PC_NUM_SECTOR);
     const double PC_UNIT_RINGGAP = PC_MAX_RADIUS / double(PC_NUM_RING);
@@ -109,6 +111,7 @@ public:
     // setter
     void setSCdistThres(double _new_thres);
     void setMaximumRadius(double _max_r);
+    void setSectorRingSize(int _sector, int _ring);
 
     // data 
     std::vector<double> polarcontexts_timestamp_; // optional.

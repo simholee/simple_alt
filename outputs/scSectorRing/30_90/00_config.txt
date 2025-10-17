@@ -1,0 +1,12 @@
+% computation finised at : Wed Oct 15 03:59:40 2025
+
+scansFolderPath        = "../../inputs/00/velodyne";
+sigma                  = 0.5; % [m]
+voxelSizeScan          = 1; % [m]
+voxelSizeMap           = 1; % [m]
+convergenceTolerance   = 1e-05;
+maxSensorRange         = 100; % [m]
+minSensorRange         = 0; % [m]
+outputFileName         = "../../outputs/scSectorRing/30_90/00";
+outputConfigFileName   = "../../outputs/scSectorRing/30_90/00_config.txt";
+avg_time_per_scan      = 198; % [ms]

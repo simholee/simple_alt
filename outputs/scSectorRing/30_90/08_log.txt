@@ -1,0 +1,4532 @@
+posegraph prior node 0 added
+running isam2 optimization ...
+posegraph odom node 1 added.
+posegraph odom node 2 added.
+posegraph odom node 3 added.
+posegraph odom node 4 added.
+posegraph odom node 5 added.
+posegraph odom node 6 added.
+posegraph odom node 7 added.
+posegraph odom node 8 added.
+posegraph odom node 9 added.
+posegraph odom node 10 added.
+posegraph odom node 11 added.
+posegraph odom node 12 added.
+posegraph odom node 13 added.
+posegraph odom node 14 added.
+posegraph odom node 15 added.
+posegraph odom node 16 added.
+posegraph odom node 17 added.
+posegraph odom node 18 added.
+posegraph odom node 19 added.
+posegraph odom node 20 added.
+posegraph odom node 21 added.
+posegraph odom node 22 added.
+posegraph odom node 23 added.
+posegraph odom node 24 added.
+posegraph odom node 25 added.
+posegraph odom node 26 added.
+posegraph odom node 27 added.
+posegraph odom node 28 added.
+posegraph odom node 29 added.
+posegraph odom node 30 added.
+[Not loop] Nearest distance: 0.63809 btn 30 and 0.
+posegraph odom node 31 added.
+posegraph odom node 32 added.
+posegraph odom node 33 added.
+posegraph odom node 34 added.
+posegraph odom node 35 added.
+posegraph odom node 36 added.
+posegraph odom node 37 added.
+posegraph odom node 38 added.
+posegraph odom node 39 added.
+posegraph odom node 40 added.
+[Not loop] Nearest distance: 0.631036 btn 40 and 0.
+posegraph odom node 41 added.
+posegraph odom node 42 added.
+posegraph odom node 43 added.
+posegraph odom node 44 added.
+posegraph odom node 45 added.
+posegraph odom node 46 added.
+posegraph odom node 47 added.
+posegraph odom node 48 added.
+posegraph odom node 49 added.
+posegraph odom node 50 added.
+[Not loop] Nearest distance: 0.665257 btn 50 and 0.
+posegraph odom node 51 added.
+posegraph odom node 52 added.
+posegraph odom node 53 added.
+posegraph odom node 54 added.
+posegraph odom node 55 added.
+posegraph odom node 56 added.
+posegraph odom node 57 added.
+posegraph odom node 58 added.
+posegraph odom node 59 added.
+posegraph odom node 60 added.
+[Not loop] Nearest distance: 0.624333 btn 60 and 0.
+posegraph odom node 61 added.
+posegraph odom node 62 added.
+posegraph odom node 63 added.
+posegraph odom node 64 added.
+posegraph odom node 65 added.
+posegraph odom node 66 added.
+posegraph odom node 67 added.
+posegraph odom node 68 added.
+posegraph odom node 69 added.
+posegraph odom node 70 added.
+[Not loop] Nearest distance: 0.664611 btn 70 and 0.
+posegraph odom node 71 added.
+posegraph odom node 72 added.
+posegraph odom node 73 added.
+posegraph odom node 74 added.
+posegraph odom node 75 added.
+posegraph odom node 76 added.
+posegraph odom node 77 added.
+posegraph odom node 78 added.
+posegraph odom node 79 added.
+posegraph odom node 80 added.
+[Not loop] Nearest distance: 0.651552 btn 80 and 0.
+posegraph odom node 81 added.
+posegraph odom node 82 added.
+posegraph odom node 83 added.
+posegraph odom node 84 added.
+posegraph odom node 85 added.
+posegraph odom node 86 added.
+posegraph odom node 87 added.
+posegraph odom node 88 added.
+posegraph odom node 89 added.
+posegraph odom node 90 added.
+[Not loop] Nearest distance: 0.695613 btn 90 and 0.
+posegraph odom node 91 added.
+posegraph odom node 92 added.
+posegraph odom node 93 added.
+posegraph odom node 94 added.
+posegraph odom node 95 added.
+posegraph odom node 96 added.
+posegraph odom node 97 added.
+posegraph odom node 98 added.
+posegraph odom node 99 added.
+posegraph odom node 100 added.
+[Not loop] Nearest distance: 0.656727 btn 100 and 0.
+running isam2 optimization ...
+posegraph odom node 101 added.
+posegraph odom node 102 added.
+posegraph odom node 103 added.
+posegraph odom node 104 added.
+posegraph odom node 105 added.
+posegraph odom node 106 added.
+posegraph odom node 107 added.
+posegraph odom node 108 added.
+posegraph odom node 109 added.
+posegraph odom node 110 added.
+[Not loop] Nearest distance: 0.653177 btn 110 and 0.
+posegraph odom node 111 added.
+posegraph odom node 112 added.
+posegraph odom node 113 added.
+posegraph odom node 114 added.
+posegraph odom node 115 added.
+posegraph odom node 116 added.
+posegraph odom node 117 added.
+posegraph odom node 118 added.
+posegraph odom node 119 added.
+posegraph odom node 120 added.
+[Not loop] Nearest distance: 0.567749 btn 120 and 0.
+posegraph odom node 121 added.
+posegraph odom node 122 added.
+posegraph odom node 123 added.
+posegraph odom node 124 added.
+posegraph odom node 125 added.
+posegraph odom node 126 added.
+posegraph odom node 127 added.
+posegraph odom node 128 added.
+posegraph odom node 129 added.
+posegraph odom node 130 added.
+[Not loop] Nearest distance: 0.587489 btn 130 and 0.
+posegraph odom node 131 added.
+posegraph odom node 132 added.
+posegraph odom node 133 added.
+posegraph odom node 134 added.
+posegraph odom node 135 added.
+posegraph odom node 136 added.
+posegraph odom node 137 added.
+posegraph odom node 138 added.
+posegraph odom node 139 added.
+posegraph odom node 140 added.
+[Not loop] Nearest distance: 0.601276 btn 140 and 0.
+posegraph odom node 141 added.
+posegraph odom node 142 added.
+posegraph odom node 143 added.
+posegraph odom node 144 added.
+posegraph odom node 145 added.
+posegraph odom node 146 added.
+posegraph odom node 147 added.
+posegraph odom node 148 added.
+posegraph odom node 149 added.
+posegraph odom node 150 added.
+[Not loop] Nearest distance: 0.613692 btn 150 and 0.
+posegraph odom node 151 added.
+posegraph odom node 152 added.
+posegraph odom node 153 added.
+posegraph odom node 154 added.
+posegraph odom node 155 added.
+posegraph odom node 156 added.
+posegraph odom node 157 added.
+posegraph odom node 158 added.
+posegraph odom node 159 added.
+posegraph odom node 160 added.
+[Not loop] Nearest distance: 0.655338 btn 160 and 0.
+posegraph odom node 161 added.
+posegraph odom node 162 added.
+posegraph odom node 163 added.
+posegraph odom node 164 added.
+posegraph odom node 165 added.
+posegraph odom node 166 added.
+posegraph odom node 167 added.
+posegraph odom node 168 added.
+posegraph odom node 169 added.
+posegraph odom node 170 added.
+[Not loop] Nearest distance: 0.664904 btn 170 and 0.
+posegraph odom node 171 added.
+posegraph odom node 172 added.
+posegraph odom node 173 added.
+posegraph odom node 174 added.
+posegraph odom node 175 added.
+posegraph odom node 176 added.
+posegraph odom node 177 added.
+posegraph odom node 178 added.
+posegraph odom node 179 added.
+posegraph odom node 180 added.
+[Not loop] Nearest distance: 0.699427 btn 180 and 0.
+posegraph odom node 181 added.
+posegraph odom node 182 added.
+posegraph odom node 183 added.
+posegraph odom node 184 added.
+posegraph odom node 185 added.
+posegraph odom node 186 added.
+posegraph odom node 187 added.
+posegraph odom node 188 added.
+posegraph odom node 189 added.
+posegraph odom node 190 added.
+[Not loop] Nearest distance: 0.62694 btn 190 and 0.
+posegraph odom node 191 added.
+posegraph odom node 192 added.
+posegraph odom node 193 added.
+posegraph odom node 194 added.
+posegraph odom node 195 added.
+posegraph odom node 196 added.
+posegraph odom node 197 added.
+posegraph odom node 198 added.
+posegraph odom node 199 added.
+posegraph odom node 200 added.
+[Not loop] Nearest distance: 0.604 btn 200 and 0.
+running isam2 optimization ...
+posegraph odom node 201 added.
+posegraph odom node 202 added.
+posegraph odom node 203 added.
+posegraph odom node 204 added.
+posegraph odom node 205 added.
+posegraph odom node 206 added.
+posegraph odom node 207 added.
+posegraph odom node 208 added.
+posegraph odom node 209 added.
+posegraph odom node 210 added.
+[Not loop] Nearest distance: 0.571804 btn 210 and 0.
+posegraph odom node 211 added.
+posegraph odom node 212 added.
+posegraph odom node 213 added.
+posegraph odom node 214 added.
+posegraph odom node 215 added.
+posegraph odom node 216 added.
+posegraph odom node 217 added.
+posegraph odom node 218 added.
+posegraph odom node 219 added.
+posegraph odom node 220 added.
+[Not loop] Nearest distance: 0.59721 btn 220 and 0.
+posegraph odom node 221 added.
+posegraph odom node 222 added.
+posegraph odom node 223 added.
+posegraph odom node 224 added.
+posegraph odom node 225 added.
+posegraph odom node 226 added.
+posegraph odom node 227 added.
+posegraph odom node 228 added.
+posegraph odom node 229 added.
+posegraph odom node 230 added.
+[Not loop] Nearest distance: 0.569489 btn 230 and 0.
+posegraph odom node 231 added.
+posegraph odom node 232 added.
+posegraph odom node 233 added.
+posegraph odom node 234 added.
+posegraph odom node 235 added.
+posegraph odom node 236 added.
+posegraph odom node 237 added.
+posegraph odom node 238 added.
+posegraph odom node 239 added.
+posegraph odom node 240 added.
+[Not loop] Nearest distance: 0.603519 btn 240 and 0.
+posegraph odom node 241 added.
+posegraph odom node 242 added.
+posegraph odom node 243 added.
+posegraph odom node 244 added.
+posegraph odom node 245 added.
+posegraph odom node 246 added.
+posegraph odom node 247 added.
+posegraph odom node 248 added.
+posegraph odom node 249 added.
+posegraph odom node 250 added.
+[Not loop] Nearest distance: 0.570318 btn 250 and 0.
+posegraph odom node 251 added.
+posegraph odom node 252 added.
+posegraph odom node 253 added.
+posegraph odom node 254 added.
+posegraph odom node 255 added.
+posegraph odom node 256 added.
+posegraph odom node 257 added.
+posegraph odom node 258 added.
+posegraph odom node 259 added.
+posegraph odom node 260 added.
+[Not loop] Nearest distance: 0.618046 btn 260 and 0.
+posegraph odom node 261 added.
+posegraph odom node 262 added.
+posegraph odom node 263 added.
+posegraph odom node 264 added.
+posegraph odom node 265 added.
+posegraph odom node 266 added.
+posegraph odom node 267 added.
+posegraph odom node 268 added.
+posegraph odom node 269 added.
+posegraph odom node 270 added.
+[Not loop] Nearest distance: 0.60791 btn 270 and 0.
+posegraph odom node 271 added.
+posegraph odom node 272 added.
+posegraph odom node 273 added.
+posegraph odom node 274 added.
+posegraph odom node 275 added.
+posegraph odom node 276 added.
+posegraph odom node 277 added.
+posegraph odom node 278 added.
+posegraph odom node 279 added.
+posegraph odom node 280 added.
+[Not loop] Nearest distance: 0.66664 btn 280 and 0.
+posegraph odom node 281 added.
+posegraph odom node 282 added.
+posegraph odom node 283 added.
+posegraph odom node 284 added.
+posegraph odom node 285 added.
+posegraph odom node 286 added.
+posegraph odom node 287 added.
+posegraph odom node 288 added.
+posegraph odom node 289 added.
+posegraph odom node 290 added.
+[Not loop] Nearest distance: 0.60668 btn 290 and 0.
+posegraph odom node 291 added.
+posegraph odom node 292 added.
+posegraph odom node 293 added.
+posegraph odom node 294 added.
+posegraph odom node 295 added.
+posegraph odom node 296 added.
+posegraph odom node 297 added.
+posegraph odom node 298 added.
+posegraph odom node 299 added.
+posegraph odom node 300 added.
+[Not loop] Nearest distance: 0.630046 btn 300 and 0.
+running isam2 optimization ...
+posegraph odom node 301 added.
+posegraph odom node 302 added.
+posegraph odom node 303 added.
+posegraph odom node 304 added.
+posegraph odom node 305 added.
+posegraph odom node 306 added.
+posegraph odom node 307 added.
+posegraph odom node 308 added.
+posegraph odom node 309 added.
+posegraph odom node 310 added.
+[Not loop] Nearest distance: 0.614121 btn 310 and 0.
+posegraph odom node 311 added.
+posegraph odom node 312 added.
+posegraph odom node 313 added.
+posegraph odom node 314 added.
+posegraph odom node 315 added.
+posegraph odom node 316 added.
+posegraph odom node 317 added.
+posegraph odom node 318 added.
+posegraph odom node 319 added.
+posegraph odom node 320 added.
+[Not loop] Nearest distance: 0.62159 btn 320 and 0.
+posegraph odom node 321 added.
+posegraph odom node 322 added.
+posegraph odom node 323 added.
+posegraph odom node 324 added.
+posegraph odom node 325 added.
+posegraph odom node 326 added.
+posegraph odom node 327 added.
+posegraph odom node 328 added.
+posegraph odom node 329 added.
+posegraph odom node 330 added.
+[Not loop] Nearest distance: 0.436711 btn 330 and 188.
+posegraph odom node 331 added.
+posegraph odom node 332 added.
+posegraph odom node 333 added.
+posegraph odom node 334 added.
+posegraph odom node 335 added.
+posegraph odom node 336 added.
+posegraph odom node 337 added.
+posegraph odom node 338 added.
+posegraph odom node 339 added.
+posegraph odom node 340 added.
+[Not loop] Nearest distance: 0.413088 btn 340 and 201.
+posegraph odom node 341 added.
+posegraph odom node 342 added.
+posegraph odom node 343 added.
+posegraph odom node 344 added.
+posegraph odom node 345 added.
+posegraph odom node 346 added.
+posegraph odom node 347 added.
+posegraph odom node 348 added.
+posegraph odom node 349 added.
+posegraph odom node 350 added.
+[Not loop] Nearest distance: 0.467746 btn 350 and 285.
+posegraph odom node 351 added.
+posegraph odom node 352 added.
+posegraph odom node 353 added.
+posegraph odom node 354 added.
+posegraph odom node 355 added.
+posegraph odom node 356 added.
+posegraph odom node 357 added.
+posegraph odom node 358 added.
+posegraph odom node 359 added.
+posegraph odom node 360 added.
+[Not loop] Nearest distance: 0.469125 btn 360 and 156.
+posegraph odom node 361 added.
+posegraph odom node 362 added.
+posegraph odom node 363 added.
+posegraph odom node 364 added.
+posegraph odom node 365 added.
+posegraph odom node 366 added.
+posegraph odom node 367 added.
+posegraph odom node 368 added.
+posegraph odom node 369 added.
+posegraph odom node 370 added.
+[Not loop] Nearest distance: 0.502854 btn 370 and 183.
+posegraph odom node 371 added.
+posegraph odom node 372 added.
+posegraph odom node 373 added.
+posegraph odom node 374 added.
+posegraph odom node 375 added.
+posegraph odom node 376 added.
+posegraph odom node 377 added.
+posegraph odom node 378 added.
+posegraph odom node 379 added.
+posegraph odom node 380 added.
+[Not loop] Nearest distance: 0.460182 btn 380 and 185.
+posegraph odom node 381 added.
+posegraph odom node 382 added.
+posegraph odom node 383 added.
+posegraph odom node 384 added.
+posegraph odom node 385 added.
+posegraph odom node 386 added.
+posegraph odom node 387 added.
+posegraph odom node 388 added.
+posegraph odom node 389 added.
+posegraph odom node 390 added.
+[Not loop] Nearest distance: 0.457013 btn 390 and 184.
+posegraph odom node 391 added.
+posegraph odom node 392 added.
+posegraph odom node 393 added.
+posegraph odom node 394 added.
+posegraph odom node 395 added.
+posegraph odom node 396 added.
+posegraph odom node 397 added.
+posegraph odom node 398 added.
+posegraph odom node 399 added.
+posegraph odom node 400 added.
+[Not loop] Nearest distance: 0.502176 btn 400 and 198.
+running isam2 optimization ...
+posegraph odom node 401 added.
+posegraph odom node 402 added.
+posegraph odom node 403 added.
+posegraph odom node 404 added.
+posegraph odom node 405 added.
+posegraph odom node 406 added.
+posegraph odom node 407 added.
+posegraph odom node 408 added.
+posegraph odom node 409 added.
+posegraph odom node 410 added.
+[Not loop] Nearest distance: 0.5465 btn 410 and 198.
+posegraph odom node 411 added.
+posegraph odom node 412 added.
+posegraph odom node 413 added.
+posegraph odom node 414 added.
+posegraph odom node 415 added.
+posegraph odom node 416 added.
+posegraph odom node 417 added.
+posegraph odom node 418 added.
+posegraph odom node 419 added.
+posegraph odom node 420 added.
+[Not loop] Nearest distance: 0.534711 btn 420 and 233.
+posegraph odom node 421 added.
+posegraph odom node 422 added.
+posegraph odom node 423 added.
+posegraph odom node 424 added.
+posegraph odom node 425 added.
+posegraph odom node 426 added.
+posegraph odom node 427 added.
+posegraph odom node 428 added.
+posegraph odom node 429 added.
+posegraph odom node 430 added.
+[Not loop] Nearest distance: 0.473167 btn 430 and 299.
+posegraph odom node 431 added.
+posegraph odom node 432 added.
+posegraph odom node 433 added.
+posegraph odom node 434 added.
+posegraph odom node 435 added.
+posegraph odom node 436 added.
+posegraph odom node 437 added.
+posegraph odom node 438 added.
+posegraph odom node 439 added.
+posegraph odom node 440 added.
+[Not loop] Nearest distance: 0.511976 btn 440 and 181.
+posegraph odom node 441 added.
+posegraph odom node 442 added.
+posegraph odom node 443 added.
+posegraph odom node 444 added.
+posegraph odom node 445 added.
+posegraph odom node 446 added.
+posegraph odom node 447 added.
+posegraph odom node 448 added.
+posegraph odom node 449 added.
+posegraph odom node 450 added.
+[Not loop] Nearest distance: 0.488584 btn 450 and 178.
+posegraph odom node 451 added.
+posegraph odom node 452 added.
+posegraph odom node 453 added.
+posegraph odom node 454 added.
+posegraph odom node 455 added.
+posegraph odom node 456 added.
+posegraph odom node 457 added.
+posegraph odom node 458 added.
+posegraph odom node 459 added.
+posegraph odom node 460 added.
+[Not loop] Nearest distance: 0.493032 btn 460 and 177.
+posegraph odom node 461 added.
+posegraph odom node 462 added.
+posegraph odom node 463 added.
+posegraph odom node 464 added.
+posegraph odom node 465 added.
+posegraph odom node 466 added.
+posegraph odom node 467 added.
+posegraph odom node 468 added.
+posegraph odom node 469 added.
+posegraph odom node 470 added.
+[Not loop] Nearest distance: 0.46526 btn 470 and 186.
+posegraph odom node 471 added.
+posegraph odom node 472 added.
+posegraph odom node 473 added.
+posegraph odom node 474 added.
+posegraph odom node 475 added.
+posegraph odom node 476 added.
+posegraph odom node 477 added.
+posegraph odom node 478 added.
+posegraph odom node 479 added.
+posegraph odom node 480 added.
+[Not loop] Nearest distance: 0.480299 btn 480 and 297.
+posegraph odom node 481 added.
+posegraph odom node 482 added.
+posegraph odom node 483 added.
+posegraph odom node 484 added.
+posegraph odom node 485 added.
+posegraph odom node 486 added.
+posegraph odom node 487 added.
+posegraph odom node 488 added.
+posegraph odom node 489 added.
+posegraph odom node 490 added.
+[Not loop] Nearest distance: 0.50933 btn 490 and 183.
+posegraph odom node 491 added.
+posegraph odom node 492 added.
+posegraph odom node 493 added.
+posegraph odom node 494 added.
+posegraph odom node 495 added.
+posegraph odom node 496 added.
+posegraph odom node 497 added.
+posegraph odom node 498 added.
+posegraph odom node 499 added.
+posegraph odom node 500 added.
+[Not loop] Nearest distance: 0.573955 btn 500 and 185.
+running isam2 optimization ...
+posegraph odom node 501 added.
+posegraph odom node 502 added.
+posegraph odom node 503 added.
+posegraph odom node 504 added.
+posegraph odom node 505 added.
+posegraph odom node 506 added.
+posegraph odom node 507 added.
+posegraph odom node 508 added.
+posegraph odom node 509 added.
+posegraph odom node 510 added.
+[Not loop] Nearest distance: 0.512569 btn 510 and 268.
+posegraph odom node 511 added.
+posegraph odom node 512 added.
+posegraph odom node 513 added.
+posegraph odom node 514 added.
+posegraph odom node 515 added.
+posegraph odom node 516 added.
+posegraph odom node 517 added.
+posegraph odom node 518 added.
+posegraph odom node 519 added.
+posegraph odom node 520 added.
+[Not loop] Nearest distance: 0.515674 btn 520 and 272.
+posegraph odom node 521 added.
+posegraph odom node 522 added.
+posegraph odom node 523 added.
+posegraph odom node 524 added.
+posegraph odom node 525 added.
+posegraph odom node 526 added.
+posegraph odom node 527 added.
+posegraph odom node 528 added.
+posegraph odom node 529 added.
+posegraph odom node 530 added.
+[Not loop] Nearest distance: 0.516369 btn 530 and 277.
+posegraph odom node 531 added.
+posegraph odom node 532 added.
+posegraph odom node 533 added.
+posegraph odom node 534 added.
+posegraph odom node 535 added.
+posegraph odom node 536 added.
+posegraph odom node 537 added.
+posegraph odom node 538 added.
+posegraph odom node 539 added.
+posegraph odom node 540 added.
+[Not loop] Nearest distance: 0.518822 btn 540 and 277.
+posegraph odom node 541 added.
+posegraph odom node 542 added.
+posegraph odom node 543 added.
+posegraph odom node 544 added.
+posegraph odom node 545 added.
+posegraph odom node 546 added.
+posegraph odom node 547 added.
+posegraph odom node 548 added.
+posegraph odom node 549 added.
+posegraph odom node 550 added.
+[Not loop] Nearest distance: 0.55939 btn 550 and 276.
+posegraph odom node 551 added.
+posegraph odom node 552 added.
+posegraph odom node 553 added.
+posegraph odom node 554 added.
+posegraph odom node 555 added.
+posegraph odom node 556 added.
+posegraph odom node 557 added.
+posegraph odom node 558 added.
+posegraph odom node 559 added.
+posegraph odom node 560 added.
+[Not loop] Nearest distance: 0.54417 btn 560 and 175.
+posegraph odom node 561 added.
+posegraph odom node 562 added.
+posegraph odom node 563 added.
+posegraph odom node 564 added.
+posegraph odom node 565 added.
+posegraph odom node 566 added.
+posegraph odom node 567 added.
+posegraph odom node 568 added.
+posegraph odom node 569 added.
+posegraph odom node 570 added.
+[Not loop] Nearest distance: 0.519555 btn 570 and 276.
+posegraph odom node 571 added.
+posegraph odom node 572 added.
+posegraph odom node 573 added.
+posegraph odom node 574 added.
+posegraph odom node 575 added.
+posegraph odom node 576 added.
+posegraph odom node 577 added.
+posegraph odom node 578 added.
+posegraph odom node 579 added.
+posegraph odom node 580 added.
+[Not loop] Nearest distance: 0.54735 btn 580 and 276.
+posegraph odom node 581 added.
+posegraph odom node 582 added.
+posegraph odom node 583 added.
+posegraph odom node 584 added.
+posegraph odom node 585 added.
+posegraph odom node 586 added.
+posegraph odom node 587 added.
+posegraph odom node 588 added.
+posegraph odom node 589 added.
+posegraph odom node 590 added.
+[Not loop] Nearest distance: 0.578418 btn 590 and 276.
+posegraph odom node 591 added.
+posegraph odom node 592 added.
+posegraph odom node 593 added.
+posegraph odom node 594 added.
+posegraph odom node 595 added.
+posegraph odom node 596 added.
+posegraph odom node 597 added.
+posegraph odom node 598 added.
+posegraph odom node 599 added.
+posegraph odom node 600 added.
+[Not loop] Nearest distance: 0.503335 btn 600 and 276.
+running isam2 optimization ...
+posegraph odom node 601 added.
+posegraph odom node 602 added.
+posegraph odom node 603 added.
+posegraph odom node 604 added.
+posegraph odom node 605 added.
+posegraph odom node 606 added.
+posegraph odom node 607 added.
+posegraph odom node 608 added.
+posegraph odom node 609 added.
+posegraph odom node 610 added.
+[Not loop] Nearest distance: 0.54657 btn 610 and 277.
+posegraph odom node 611 added.
+posegraph odom node 612 added.
+posegraph odom node 613 added.
+posegraph odom node 614 added.
+posegraph odom node 615 added.
+posegraph odom node 616 added.
+posegraph odom node 617 added.
+posegraph odom node 618 added.
+posegraph odom node 619 added.
+posegraph odom node 620 added.
+[Not loop] Nearest distance: 0.60968 btn 620 and 177.
+posegraph odom node 621 added.
+posegraph odom node 622 added.
+posegraph odom node 623 added.
+posegraph odom node 624 added.
+posegraph odom node 625 added.
+posegraph odom node 626 added.
+posegraph odom node 627 added.
+posegraph odom node 628 added.
+posegraph odom node 629 added.
+posegraph odom node 630 added.
+[Not loop] Nearest distance: 0.385716 btn 630 and 560.
+posegraph odom node 631 added.
+posegraph odom node 632 added.
+posegraph odom node 633 added.
+posegraph odom node 634 added.
+posegraph odom node 635 added.
+posegraph odom node 636 added.
+posegraph odom node 637 added.
+posegraph odom node 638 added.
+posegraph odom node 639 added.
+posegraph odom node 640 added.
+[Not loop] Nearest distance: 0.391186 btn 640 and 561.
+posegraph odom node 641 added.
+posegraph odom node 642 added.
+posegraph odom node 643 added.
+posegraph odom node 644 added.
+posegraph odom node 645 added.
+posegraph odom node 646 added.
+posegraph odom node 647 added.
+posegraph odom node 648 added.
+posegraph odom node 649 added.
+posegraph odom node 650 added.
+[Not loop] Nearest distance: 0.409184 btn 650 and 582.
+posegraph odom node 651 added.
+posegraph odom node 652 added.
+posegraph odom node 653 added.
+posegraph odom node 654 added.
+posegraph odom node 655 added.
+posegraph odom node 656 added.
+posegraph odom node 657 added.
+posegraph odom node 658 added.
+posegraph odom node 659 added.
+posegraph odom node 660 added.
+[Not loop] Nearest distance: 0.437131 btn 660 and 527.
+posegraph odom node 661 added.
+posegraph odom node 662 added.
+posegraph odom node 663 added.
+posegraph odom node 664 added.
+posegraph odom node 665 added.
+posegraph odom node 666 added.
+posegraph odom node 667 added.
+posegraph odom node 668 added.
+posegraph odom node 669 added.
+posegraph odom node 670 added.
+[Not loop] Nearest distance: 0.392257 btn 670 and 528.
+posegraph odom node 671 added.
+posegraph odom node 672 added.
+posegraph odom node 673 added.
+posegraph odom node 674 added.
+posegraph odom node 675 added.
+posegraph odom node 676 added.
+posegraph odom node 677 added.
+posegraph odom node 678 added.
+posegraph odom node 679 added.
+posegraph odom node 680 added.
+[Not loop] Nearest distance: 0.46764 btn 680 and 522.
+posegraph odom node 681 added.
+posegraph odom node 682 added.
+posegraph odom node 683 added.
+posegraph odom node 684 added.
+posegraph odom node 685 added.
+posegraph odom node 686 added.
+posegraph odom node 687 added.
+posegraph odom node 688 added.
+posegraph odom node 689 added.
+posegraph odom node 690 added.
+[Not loop] Nearest distance: 0.55379 btn 690 and 522.
+posegraph odom node 691 added.
+posegraph odom node 692 added.
+posegraph odom node 693 added.
+posegraph odom node 694 added.
+posegraph odom node 695 added.
+posegraph odom node 696 added.
+posegraph odom node 697 added.
+posegraph odom node 698 added.
+posegraph odom node 699 added.
+posegraph odom node 700 added.
+[Not loop] Nearest distance: 0.567598 btn 700 and 176.
+running isam2 optimization ...
+posegraph odom node 701 added.
+posegraph odom node 702 added.
+posegraph odom node 703 added.
+posegraph odom node 704 added.
+posegraph odom node 705 added.
+posegraph odom node 706 added.
+posegraph odom node 707 added.
+posegraph odom node 708 added.
+posegraph odom node 709 added.
+posegraph odom node 710 added.
+[Not loop] Nearest distance: 0.610077 btn 710 and 451.
+posegraph odom node 711 added.
+posegraph odom node 712 added.
+posegraph odom node 713 added.
+posegraph odom node 714 added.
+posegraph odom node 715 added.
+posegraph odom node 716 added.
+posegraph odom node 717 added.
+posegraph odom node 718 added.
+posegraph odom node 719 added.
+posegraph odom node 720 added.
+[Not loop] Nearest distance: 0.635759 btn 720 and 445.
+posegraph odom node 721 added.
+posegraph odom node 722 added.
+posegraph odom node 723 added.
+posegraph odom node 724 added.
+posegraph odom node 725 added.
+posegraph odom node 726 added.
+posegraph odom node 727 added.
+posegraph odom node 728 added.
+posegraph odom node 729 added.
+posegraph odom node 730 added.
+[Not loop] Nearest distance: 0.517562 btn 730 and 515.
+posegraph odom node 731 added.
+posegraph odom node 732 added.
+posegraph odom node 733 added.
+posegraph odom node 734 added.
+posegraph odom node 735 added.
+posegraph odom node 736 added.
+posegraph odom node 737 added.
+posegraph odom node 738 added.
+posegraph odom node 739 added.
+posegraph odom node 740 added.
+[Not loop] Nearest distance: 0.429572 btn 740 and 522.
+posegraph odom node 741 added.
+posegraph odom node 742 added.
+posegraph odom node 743 added.
+posegraph odom node 744 added.
+posegraph odom node 745 added.
+posegraph odom node 746 added.
+posegraph odom node 747 added.
+posegraph odom node 748 added.
+posegraph odom node 749 added.
+posegraph odom node 750 added.
+[Not loop] Nearest distance: 0.500915 btn 750 and 576.
+posegraph odom node 751 added.
+posegraph odom node 752 added.
+posegraph odom node 753 added.
+posegraph odom node 754 added.
+posegraph odom node 755 added.
+posegraph odom node 756 added.
+posegraph odom node 757 added.
+posegraph odom node 758 added.
+posegraph odom node 759 added.
+posegraph odom node 760 added.
+[Not loop] Nearest distance: 0.654998 btn 760 and 464.
+posegraph odom node 761 added.
+posegraph odom node 762 added.
+posegraph odom node 763 added.
+posegraph odom node 764 added.
+posegraph odom node 765 added.
+posegraph odom node 766 added.
+posegraph odom node 767 added.
+posegraph odom node 768 added.
+posegraph odom node 769 added.
+posegraph odom node 770 added.
+[Not loop] Nearest distance: 0.589697 btn 770 and 514.
+posegraph odom node 771 added.
+posegraph odom node 772 added.
+posegraph odom node 773 added.
+posegraph odom node 774 added.
+posegraph odom node 775 added.
+posegraph odom node 776 added.
+posegraph odom node 777 added.
+posegraph odom node 778 added.
+posegraph odom node 779 added.
+posegraph odom node 780 added.
+[Not loop] Nearest distance: 0.545119 btn 780 and 521.
+posegraph odom node 781 added.
+posegraph odom node 782 added.
+posegraph odom node 783 added.
+posegraph odom node 784 added.
+posegraph odom node 785 added.
+posegraph odom node 786 added.
+posegraph odom node 787 added.
+posegraph odom node 788 added.
+posegraph odom node 789 added.
+posegraph odom node 790 added.
+[Not loop] Nearest distance: 0.531281 btn 790 and 176.
+posegraph odom node 791 added.
+posegraph odom node 792 added.
+posegraph odom node 793 added.
+posegraph odom node 794 added.
+posegraph odom node 795 added.
+posegraph odom node 796 added.
+posegraph odom node 797 added.
+posegraph odom node 798 added.
+posegraph odom node 799 added.
+posegraph odom node 800 added.
+[Not loop] Nearest distance: 0.577031 btn 800 and 176.
+running isam2 optimization ...
+posegraph odom node 801 added.
+posegraph odom node 802 added.
+posegraph odom node 803 added.
+posegraph odom node 804 added.
+posegraph odom node 805 added.
+posegraph odom node 806 added.
+posegraph odom node 807 added.
+posegraph odom node 808 added.
+posegraph odom node 809 added.
+posegraph odom node 810 added.
+[Not loop] Nearest distance: 0.581883 btn 810 and 515.
+posegraph odom node 811 added.
+posegraph odom node 812 added.
+posegraph odom node 813 added.
+posegraph odom node 814 added.
+posegraph odom node 815 added.
+posegraph odom node 816 added.
+posegraph odom node 817 added.
+posegraph odom node 818 added.
+posegraph odom node 819 added.
+posegraph odom node 820 added.
+[Not loop] Nearest distance: 0.472716 btn 820 and 517.
+posegraph odom node 821 added.
+posegraph odom node 822 added.
+posegraph odom node 823 added.
+posegraph odom node 824 added.
+posegraph odom node 825 added.
+posegraph odom node 826 added.
+posegraph odom node 827 added.
+posegraph odom node 828 added.
+posegraph odom node 829 added.
+posegraph odom node 830 added.
+[Not loop] Nearest distance: 0.434502 btn 830 and 585.
+posegraph odom node 831 added.
+posegraph odom node 832 added.
+posegraph odom node 833 added.
+posegraph odom node 834 added.
+posegraph odom node 835 added.
+posegraph odom node 836 added.
+posegraph odom node 837 added.
+posegraph odom node 838 added.
+posegraph odom node 839 added.
+posegraph odom node 840 added.
+[Not loop] Nearest distance: 0.4135 btn 840 and 537.
+posegraph odom node 841 added.
+posegraph odom node 842 added.
+posegraph odom node 843 added.
+posegraph odom node 844 added.
+posegraph odom node 845 added.
+posegraph odom node 846 added.
+posegraph odom node 847 added.
+posegraph odom node 848 added.
+posegraph odom node 849 added.
+posegraph odom node 850 added.
+[Not loop] Nearest distance: 0.306726 btn 850 and 546.
+posegraph odom node 851 added.
+posegraph odom node 852 added.
+posegraph odom node 853 added.
+posegraph odom node 854 added.
+posegraph odom node 855 added.
+posegraph odom node 856 added.
+posegraph odom node 857 added.
+posegraph odom node 858 added.
+posegraph odom node 859 added.
+posegraph odom node 860 added.
+[Not loop] Nearest distance: 0.396434 btn 860 and 559.
+posegraph odom node 861 added.
+posegraph odom node 862 added.
+posegraph odom node 863 added.
+posegraph odom node 864 added.
+posegraph odom node 865 added.
+posegraph odom node 866 added.
+posegraph odom node 867 added.
+posegraph odom node 868 added.
+posegraph odom node 869 added.
+posegraph odom node 870 added.
+[Not loop] Nearest distance: 0.353199 btn 870 and 559.
+posegraph odom node 871 added.
+posegraph odom node 872 added.
+posegraph odom node 873 added.
+posegraph odom node 874 added.
+posegraph odom node 875 added.
+posegraph odom node 876 added.
+posegraph odom node 877 added.
+posegraph odom node 878 added.
+posegraph odom node 879 added.
+posegraph odom node 880 added.
+[Not loop] Nearest distance: 0.352565 btn 880 and 533.
+posegraph odom node 881 added.
+posegraph odom node 882 added.
+posegraph odom node 883 added.
+posegraph odom node 884 added.
+posegraph odom node 885 added.
+posegraph odom node 886 added.
+posegraph odom node 887 added.
+posegraph odom node 888 added.
+posegraph odom node 889 added.
+posegraph odom node 890 added.
+[Not loop] Nearest distance: 0.274339 btn 890 and 547.
+posegraph odom node 891 added.
+posegraph odom node 892 added.
+posegraph odom node 893 added.
+posegraph odom node 894 added.
+posegraph odom node 895 added.
+posegraph odom node 896 added.
+posegraph odom node 897 added.
+posegraph odom node 898 added.
+posegraph odom node 899 added.
+posegraph odom node 900 added.
+[Not loop] Nearest distance: 0.381732 btn 900 and 587.
+running isam2 optimization ...
+posegraph odom node 901 added.
+posegraph odom node 902 added.
+posegraph odom node 903 added.
+posegraph odom node 904 added.
+posegraph odom node 905 added.
+posegraph odom node 906 added.
+posegraph odom node 907 added.
+posegraph odom node 908 added.
+posegraph odom node 909 added.
+posegraph odom node 910 added.
+[Not loop] Nearest distance: 0.380211 btn 910 and 584.
+posegraph odom node 911 added.
+posegraph odom node 912 added.
+posegraph odom node 913 added.
+posegraph odom node 914 added.
+posegraph odom node 915 added.
+posegraph odom node 916 added.
+posegraph odom node 917 added.
+posegraph odom node 918 added.
+posegraph odom node 919 added.
+posegraph odom node 920 added.
+[Not loop] Nearest distance: 0.411026 btn 920 and 580.
+posegraph odom node 921 added.
+posegraph odom node 922 added.
+posegraph odom node 923 added.
+posegraph odom node 924 added.
+posegraph odom node 925 added.
+posegraph odom node 926 added.
+posegraph odom node 927 added.
+posegraph odom node 928 added.
+posegraph odom node 929 added.
+posegraph odom node 930 added.
+[Not loop] Nearest distance: 0.27797 btn 930 and 560.
+posegraph odom node 931 added.
+posegraph odom node 932 added.
+posegraph odom node 933 added.
+posegraph odom node 934 added.
+posegraph odom node 935 added.
+posegraph odom node 936 added.
+posegraph odom node 937 added.
+posegraph odom node 938 added.
+posegraph odom node 939 added.
+posegraph odom node 940 added.
+[Not loop] Nearest distance: 0.322225 btn 940 and 868.
+posegraph odom node 941 added.
+posegraph odom node 942 added.
+posegraph odom node 943 added.
+posegraph odom node 944 added.
+posegraph odom node 945 added.
+posegraph odom node 946 added.
+posegraph odom node 947 added.
+posegraph odom node 948 added.
+posegraph odom node 949 added.
+posegraph odom node 950 added.
+[Not loop] Nearest distance: 0.29488 btn 950 and 890.
+posegraph odom node 951 added.
+posegraph odom node 952 added.
+posegraph odom node 953 added.
+posegraph odom node 954 added.
+posegraph odom node 955 added.
+posegraph odom node 956 added.
+posegraph odom node 957 added.
+posegraph odom node 958 added.
+posegraph odom node 959 added.
+posegraph odom node 960 added.
+[Not loop] Nearest distance: 0.29171 btn 960 and 891.
+posegraph odom node 961 added.
+posegraph odom node 962 added.
+posegraph odom node 963 added.
+posegraph odom node 964 added.
+posegraph odom node 965 added.
+posegraph odom node 966 added.
+posegraph odom node 967 added.
+posegraph odom node 968 added.
+posegraph odom node 969 added.
+posegraph odom node 970 added.
+[Not loop] Nearest distance: 0.354254 btn 970 and 672.
+posegraph odom node 971 added.
+posegraph odom node 972 added.
+posegraph odom node 973 added.
+posegraph odom node 974 added.
+posegraph odom node 975 added.
+posegraph odom node 976 added.
+posegraph odom node 977 added.
+posegraph odom node 978 added.
+posegraph odom node 979 added.
+posegraph odom node 980 added.
+[Not loop] Nearest distance: 0.462718 btn 980 and 678.
+posegraph odom node 981 added.
+posegraph odom node 982 added.
+posegraph odom node 983 added.
+posegraph odom node 984 added.
+posegraph odom node 985 added.
+posegraph odom node 986 added.
+posegraph odom node 987 added.
+posegraph odom node 988 added.
+posegraph odom node 989 added.
+posegraph odom node 990 added.
+[Not loop] Nearest distance: 0.557301 btn 990 and 275.
+posegraph odom node 991 added.
+posegraph odom node 992 added.
+posegraph odom node 993 added.
+posegraph odom node 994 added.
+posegraph odom node 995 added.
+posegraph odom node 996 added.
+posegraph odom node 997 added.
+posegraph odom node 998 added.
+posegraph odom node 999 added.
+posegraph odom node 1000 added.
+[Not loop] Nearest distance: 0.480692 btn 1000 and 407.
+running isam2 optimization ...
+posegraph odom node 1001 added.
+posegraph odom node 1002 added.
+posegraph odom node 1003 added.
+posegraph odom node 1004 added.
+posegraph odom node 1005 added.
+posegraph odom node 1006 added.
+posegraph odom node 1007 added.
+posegraph odom node 1008 added.
+posegraph odom node 1009 added.
+posegraph odom node 1010 added.
+[Not loop] Nearest distance: 0.497096 btn 1010 and 427.
+posegraph odom node 1011 added.
+posegraph odom node 1012 added.
+posegraph odom node 1013 added.
+posegraph odom node 1014 added.
+posegraph odom node 1015 added.
+posegraph odom node 1016 added.
+posegraph odom node 1017 added.
+posegraph odom node 1018 added.
+posegraph odom node 1019 added.
+posegraph odom node 1020 added.
+[Not loop] Nearest distance: 0.53455 btn 1020 and 493.
+posegraph odom node 1021 added.
+posegraph odom node 1022 added.
+posegraph odom node 1023 added.
+posegraph odom node 1024 added.
+posegraph odom node 1025 added.
+posegraph odom node 1026 added.
+posegraph odom node 1027 added.
+posegraph odom node 1028 added.
+posegraph odom node 1029 added.
+posegraph odom node 1030 added.
+[Not loop] Nearest distance: 0.481193 btn 1030 and 342.
+posegraph odom node 1031 added.
+posegraph odom node 1032 added.
+posegraph odom node 1033 added.
+posegraph odom node 1034 added.
+posegraph odom node 1035 added.
+posegraph odom node 1036 added.
+posegraph odom node 1037 added.
+posegraph odom node 1038 added.
+posegraph odom node 1039 added.
+posegraph odom node 1040 added.
+[Not loop] Nearest distance: 0.469576 btn 1040 and 188.
+posegraph odom node 1041 added.
+posegraph odom node 1042 added.
+posegraph odom node 1043 added.
+posegraph odom node 1044 added.
+posegraph odom node 1045 added.
+posegraph odom node 1046 added.
+posegraph odom node 1047 added.
+posegraph odom node 1048 added.
+posegraph odom node 1049 added.
+posegraph odom node 1050 added.
+[Not loop] Nearest distance: 0.493606 btn 1050 and 189.
+posegraph odom node 1051 added.
+posegraph odom node 1052 added.
+posegraph odom node 1053 added.
+posegraph odom node 1054 added.
+posegraph odom node 1055 added.
+posegraph odom node 1056 added.
+posegraph odom node 1057 added.
+posegraph odom node 1058 added.
+posegraph odom node 1059 added.
+posegraph odom node 1060 added.
+[Not loop] Nearest distance: 0.522015 btn 1060 and 491.
+posegraph odom node 1061 added.
+posegraph odom node 1062 added.
+posegraph odom node 1063 added.
+posegraph odom node 1064 added.
+posegraph odom node 1065 added.
+posegraph odom node 1066 added.
+posegraph odom node 1067 added.
+posegraph odom node 1068 added.
+posegraph odom node 1069 added.
+posegraph odom node 1070 added.
+[Not loop] Nearest distance: 0.556136 btn 1070 and 494.
+posegraph odom node 1071 added.
+posegraph odom node 1072 added.
+posegraph odom node 1073 added.
+posegraph odom node 1074 added.
+posegraph odom node 1075 added.
+posegraph odom node 1076 added.
+posegraph odom node 1077 added.
+posegraph odom node 1078 added.
+posegraph odom node 1079 added.
+posegraph odom node 1080 added.
+[Not loop] Nearest distance: 0.56148 btn 1080 and 488.
+posegraph odom node 1081 added.
+posegraph odom node 1082 added.
+posegraph odom node 1083 added.
+posegraph odom node 1084 added.
+posegraph odom node 1085 added.
+posegraph odom node 1086 added.
+posegraph odom node 1087 added.
+posegraph odom node 1088 added.
+posegraph odom node 1089 added.
+posegraph odom node 1090 added.
+[Not loop] Nearest distance: 0.491069 btn 1090 and 495.
+posegraph odom node 1091 added.
+posegraph odom node 1092 added.
+posegraph odom node 1093 added.
+posegraph odom node 1094 added.
+posegraph odom node 1095 added.
+posegraph odom node 1096 added.
+posegraph odom node 1097 added.
+posegraph odom node 1098 added.
+posegraph odom node 1099 added.
+posegraph odom node 1100 added.
+[Not loop] Nearest distance: 0.53798 btn 1100 and 813.
+running isam2 optimization ...
+posegraph odom node 1101 added.
+posegraph odom node 1102 added.
+posegraph odom node 1103 added.
+posegraph odom node 1104 added.
+posegraph odom node 1105 added.
+posegraph odom node 1106 added.
+posegraph odom node 1107 added.
+posegraph odom node 1108 added.
+posegraph odom node 1109 added.
+posegraph odom node 1110 added.
+[Not loop] Nearest distance: 0.523903 btn 1110 and 675.
+posegraph odom node 1111 added.
+posegraph odom node 1112 added.
+posegraph odom node 1113 added.
+posegraph odom node 1114 added.
+posegraph odom node 1115 added.
+posegraph odom node 1116 added.
+posegraph odom node 1117 added.
+posegraph odom node 1118 added.
+posegraph odom node 1119 added.
+posegraph odom node 1120 added.
+[Not loop] Nearest distance: 0.559479 btn 1120 and 680.
+posegraph odom node 1121 added.
+posegraph odom node 1122 added.
+posegraph odom node 1123 added.
+posegraph odom node 1124 added.
+posegraph odom node 1125 added.
+posegraph odom node 1126 added.
+posegraph odom node 1127 added.
+posegraph odom node 1128 added.
+posegraph odom node 1129 added.
+posegraph odom node 1130 added.
+[Not loop] Nearest distance: 0.584148 btn 1130 and 699.
+posegraph odom node 1131 added.
+posegraph odom node 1132 added.
+posegraph odom node 1133 added.
+posegraph odom node 1134 added.
+posegraph odom node 1135 added.
+posegraph odom node 1136 added.
+posegraph odom node 1137 added.
+posegraph odom node 1138 added.
+posegraph odom node 1139 added.
+posegraph odom node 1140 added.
+[Not loop] Nearest distance: 0.483411 btn 1140 and 895.
+posegraph odom node 1141 added.
+posegraph odom node 1142 added.
+posegraph odom node 1143 added.
+posegraph odom node 1144 added.
+posegraph odom node 1145 added.
+posegraph odom node 1146 added.
+posegraph odom node 1147 added.
+posegraph odom node 1148 added.
+posegraph odom node 1149 added.
+posegraph odom node 1150 added.
+[Not loop] Nearest distance: 0.423267 btn 1150 and 585.
+posegraph odom node 1151 added.
+posegraph odom node 1152 added.
+posegraph odom node 1153 added.
+posegraph odom node 1154 added.
+posegraph odom node 1155 added.
+posegraph odom node 1156 added.
+posegraph odom node 1157 added.
+posegraph odom node 1158 added.
+posegraph odom node 1159 added.
+posegraph odom node 1160 added.
+[Not loop] Nearest distance: 0.376991 btn 1160 and 528.
+posegraph odom node 1161 added.
+posegraph odom node 1162 added.
+posegraph odom node 1163 added.
+posegraph odom node 1164 added.
+posegraph odom node 1165 added.
+posegraph odom node 1166 added.
+posegraph odom node 1167 added.
+posegraph odom node 1168 added.
+posegraph odom node 1169 added.
+posegraph odom node 1170 added.
+[Not loop] Nearest distance: 0.386119 btn 1170 and 646.
+posegraph odom node 1171 added.
+posegraph odom node 1172 added.
+posegraph odom node 1173 added.
+posegraph odom node 1174 added.
+posegraph odom node 1175 added.
+posegraph odom node 1176 added.
+posegraph odom node 1177 added.
+posegraph odom node 1178 added.
+posegraph odom node 1179 added.
+posegraph odom node 1180 added.
+[Not loop] Nearest distance: 0.375836 btn 1180 and 851.
+posegraph odom node 1181 added.
+posegraph odom node 1182 added.
+posegraph odom node 1183 added.
+posegraph odom node 1184 added.
+posegraph odom node 1185 added.
+posegraph odom node 1186 added.
+posegraph odom node 1187 added.
+posegraph odom node 1188 added.
+posegraph odom node 1189 added.
+posegraph odom node 1190 added.
+[Not loop] Nearest distance: 0.349071 btn 1190 and 534.
+posegraph odom node 1191 added.
+posegraph odom node 1192 added.
+posegraph odom node 1193 added.
+posegraph odom node 1194 added.
+posegraph odom node 1195 added.
+posegraph odom node 1196 added.
+posegraph odom node 1197 added.
+posegraph odom node 1198 added.
+posegraph odom node 1199 added.
+posegraph odom node 1200 added.
+[Not loop] Nearest distance: 0.306994 btn 1200 and 605.
+running isam2 optimization ...
+posegraph odom node 1201 added.
+posegraph odom node 1202 added.
+posegraph odom node 1203 added.
+posegraph odom node 1204 added.
+posegraph odom node 1205 added.
+posegraph odom node 1206 added.
+posegraph odom node 1207 added.
+posegraph odom node 1208 added.
+posegraph odom node 1209 added.
+posegraph odom node 1210 added.
+[Not loop] Nearest distance: 0.281004 btn 1210 and 551.
+posegraph odom node 1211 added.
+posegraph odom node 1212 added.
+posegraph odom node 1213 added.
+posegraph odom node 1214 added.
+posegraph odom node 1215 added.
+posegraph odom node 1216 added.
+posegraph odom node 1217 added.
+posegraph odom node 1218 added.
+posegraph odom node 1219 added.
+posegraph odom node 1220 added.
+[Not loop] Nearest distance: 0.288289 btn 1220 and 551.
+posegraph odom node 1221 added.
+posegraph odom node 1222 added.
+posegraph odom node 1223 added.
+posegraph odom node 1224 added.
+posegraph odom node 1225 added.
+posegraph odom node 1226 added.
+posegraph odom node 1227 added.
+posegraph odom node 1228 added.
+posegraph odom node 1229 added.
+posegraph odom node 1230 added.
+[Not loop] Nearest distance: 0.378829 btn 1230 and 889.
+posegraph odom node 1231 added.
+posegraph odom node 1232 added.
+posegraph odom node 1233 added.
+posegraph odom node 1234 added.
+posegraph odom node 1235 added.
+posegraph odom node 1236 added.
+posegraph odom node 1237 added.
+posegraph odom node 1238 added.
+posegraph odom node 1239 added.
+posegraph odom node 1240 added.
+[Not loop] Nearest distance: 0.363285 btn 1240 and 843.
+posegraph odom node 1241 added.
+posegraph odom node 1242 added.
+posegraph odom node 1243 added.
+posegraph odom node 1244 added.
+posegraph odom node 1245 added.
+posegraph odom node 1246 added.
+posegraph odom node 1247 added.
+posegraph odom node 1248 added.
+posegraph odom node 1249 added.
+posegraph odom node 1250 added.
+[Not loop] Nearest distance: 0.374613 btn 1250 and 890.
+posegraph odom node 1251 added.
+posegraph odom node 1252 added.
+posegraph odom node 1253 added.
+posegraph odom node 1254 added.
+posegraph odom node 1255 added.
+posegraph odom node 1256 added.
+posegraph odom node 1257 added.
+posegraph odom node 1258 added.
+posegraph odom node 1259 added.
+posegraph odom node 1260 added.
+[Not loop] Nearest distance: 0.393925 btn 1260 and 951.
+posegraph odom node 1261 added.
+posegraph odom node 1262 added.
+posegraph odom node 1263 added.
+posegraph odom node 1264 added.
+posegraph odom node 1265 added.
+posegraph odom node 1266 added.
+posegraph odom node 1267 added.
+posegraph odom node 1268 added.
+posegraph odom node 1269 added.
+posegraph odom node 1270 added.
+[Not loop] Nearest distance: 0.373372 btn 1270 and 825.
+posegraph odom node 1271 added.
+posegraph odom node 1272 added.
+posegraph odom node 1273 added.
+posegraph odom node 1274 added.
+posegraph odom node 1275 added.
+posegraph odom node 1276 added.
+posegraph odom node 1277 added.
+posegraph odom node 1278 added.
+posegraph odom node 1279 added.
+posegraph odom node 1280 added.
+[Not loop] Nearest distance: 0.375171 btn 1280 and 820.
+posegraph odom node 1281 added.
+posegraph odom node 1282 added.
+posegraph odom node 1283 added.
+posegraph odom node 1284 added.
+posegraph odom node 1285 added.
+posegraph odom node 1286 added.
+posegraph odom node 1287 added.
+posegraph odom node 1288 added.
+posegraph odom node 1289 added.
+posegraph odom node 1290 added.
+[Not loop] Nearest distance: 0.357648 btn 1290 and 813.
+posegraph odom node 1291 added.
+posegraph odom node 1292 added.
+posegraph odom node 1293 added.
+posegraph odom node 1294 added.
+posegraph odom node 1295 added.
+posegraph odom node 1296 added.
+posegraph odom node 1297 added.
+posegraph odom node 1298 added.
+posegraph odom node 1299 added.
+posegraph odom node 1300 added.
+[Not loop] Nearest distance: 0.402581 btn 1300 and 805.
+running isam2 optimization ...
+posegraph odom node 1301 added.
+posegraph odom node 1302 added.
+posegraph odom node 1303 added.
+posegraph odom node 1304 added.
+posegraph odom node 1305 added.
+posegraph odom node 1306 added.
+posegraph odom node 1307 added.
+posegraph odom node 1308 added.
+posegraph odom node 1309 added.
+posegraph odom node 1310 added.
+[Not loop] Nearest distance: 0.444364 btn 1310 and 806.
+posegraph odom node 1311 added.
+posegraph odom node 1312 added.
+posegraph odom node 1313 added.
+posegraph odom node 1314 added.
+posegraph odom node 1315 added.
+posegraph odom node 1316 added.
+posegraph odom node 1317 added.
+posegraph odom node 1318 added.
+posegraph odom node 1319 added.
+posegraph odom node 1320 added.
+[Not loop] Nearest distance: 0.589672 btn 1320 and 464.
+posegraph odom node 1321 added.
+posegraph odom node 1322 added.
+posegraph odom node 1323 added.
+posegraph odom node 1324 added.
+posegraph odom node 1325 added.
+posegraph odom node 1326 added.
+posegraph odom node 1327 added.
+posegraph odom node 1328 added.
+posegraph odom node 1329 added.
+posegraph odom node 1330 added.
+[Not loop] Nearest distance: 0.386834 btn 1330 and 791.
+posegraph odom node 1331 added.
+posegraph odom node 1332 added.
+posegraph odom node 1333 added.
+posegraph odom node 1334 added.
+posegraph odom node 1335 added.
+posegraph odom node 1336 added.
+posegraph odom node 1337 added.
+posegraph odom node 1338 added.
+posegraph odom node 1339 added.
+posegraph odom node 1340 added.
+[Not loop] Nearest distance: 0.438745 btn 1340 and 515.
+posegraph odom node 1341 added.
+posegraph odom node 1342 added.
+posegraph odom node 1343 added.
+posegraph odom node 1344 added.
+posegraph odom node 1345 added.
+posegraph odom node 1346 added.
+posegraph odom node 1347 added.
+posegraph odom node 1348 added.
+posegraph odom node 1349 added.
+posegraph odom node 1350 added.
+[Not loop] Nearest distance: 0.523514 btn 1350 and 745.
+posegraph odom node 1351 added.
+posegraph odom node 1352 added.
+posegraph odom node 1353 added.
+posegraph odom node 1354 added.
+posegraph odom node 1355 added.
+posegraph odom node 1356 added.
+posegraph odom node 1357 added.
+posegraph odom node 1358 added.
+posegraph odom node 1359 added.
+posegraph odom node 1360 added.
+[Not loop] Nearest distance: 0.484981 btn 1360 and 1128.
+posegraph odom node 1361 added.
+posegraph odom node 1362 added.
+posegraph odom node 1363 added.
+posegraph odom node 1364 added.
+posegraph odom node 1365 added.
+posegraph odom node 1366 added.
+posegraph odom node 1367 added.
+posegraph odom node 1368 added.
+posegraph odom node 1369 added.
+posegraph odom node 1370 added.
+[Not loop] Nearest distance: 0.446414 btn 1370 and 655.
+posegraph odom node 1371 added.
+posegraph odom node 1372 added.
+posegraph odom node 1373 added.
+posegraph odom node 1374 added.
+posegraph odom node 1375 added.
+posegraph odom node 1376 added.
+posegraph odom node 1377 added.
+posegraph odom node 1378 added.
+posegraph odom node 1379 added.
+posegraph odom node 1380 added.
+[Not loop] Nearest distance: 0.429951 btn 1380 and 1144.
+posegraph odom node 1381 added.
+posegraph odom node 1382 added.
+posegraph odom node 1383 added.
+posegraph odom node 1384 added.
+posegraph odom node 1385 added.
+posegraph odom node 1386 added.
+posegraph odom node 1387 added.
+posegraph odom node 1388 added.
+posegraph odom node 1389 added.
+posegraph odom node 1390 added.
+[Not loop] Nearest distance: 0.447036 btn 1390 and 815.
+posegraph odom node 1391 added.
+posegraph odom node 1392 added.
+posegraph odom node 1393 added.
+posegraph odom node 1394 added.
+posegraph odom node 1395 added.
+posegraph odom node 1396 added.
+posegraph odom node 1397 added.
+posegraph odom node 1398 added.
+posegraph odom node 1399 added.
+posegraph odom node 1400 added.
+[Not loop] Nearest distance: 0.407379 btn 1400 and 786.
+running isam2 optimization ...
+posegraph odom node 1401 added.
+posegraph odom node 1402 added.
+posegraph odom node 1403 added.
+posegraph odom node 1404 added.
+posegraph odom node 1405 added.
+posegraph odom node 1406 added.
+posegraph odom node 1407 added.
+posegraph odom node 1408 added.
+posegraph odom node 1409 added.
+posegraph odom node 1410 added.
+[Not loop] Nearest distance: 0.427056 btn 1410 and 707.
+posegraph odom node 1411 added.
+posegraph odom node 1412 added.
+posegraph odom node 1413 added.
+posegraph odom node 1414 added.
+posegraph odom node 1415 added.
+posegraph odom node 1416 added.
+posegraph odom node 1417 added.
+posegraph odom node 1418 added.
+posegraph odom node 1419 added.
+posegraph odom node 1420 added.
+[Not loop] Nearest distance: 0.301053 btn 1420 and 795.
+posegraph odom node 1421 added.
+posegraph odom node 1422 added.
+posegraph odom node 1423 added.
+posegraph odom node 1424 added.
+posegraph odom node 1425 added.
+posegraph odom node 1426 added.
+posegraph odom node 1427 added.
+posegraph odom node 1428 added.
+posegraph odom node 1429 added.
+posegraph odom node 1430 added.
+[Not loop] Nearest distance: 0.229661 btn 1430 and 780.
+posegraph odom node 1431 added.
+posegraph odom node 1432 added.
+posegraph odom node 1433 added.
+posegraph odom node 1434 added.
+posegraph odom node 1435 added.
+posegraph odom node 1436 added.
+posegraph odom node 1437 added.
+posegraph odom node 1438 added.
+posegraph odom node 1439 added.
+posegraph odom node 1440 added.
+[Not loop] Nearest distance: 0.345539 btn 1440 and 769.
+posegraph odom node 1441 added.
+posegraph odom node 1442 added.
+posegraph odom node 1443 added.
+posegraph odom node 1444 added.
+posegraph odom node 1445 added.
+posegraph odom node 1446 added.
+posegraph odom node 1447 added.
+posegraph odom node 1448 added.
+posegraph odom node 1449 added.
+posegraph odom node 1450 added.
+[Not loop] Nearest distance: 0.396739 btn 1450 and 758.
+posegraph odom node 1451 added.
+posegraph odom node 1452 added.
+posegraph odom node 1453 added.
+posegraph odom node 1454 added.
+posegraph odom node 1455 added.
+posegraph odom node 1456 added.
+posegraph odom node 1457 added.
+posegraph odom node 1458 added.
+posegraph odom node 1459 added.
+posegraph odom node 1460 added.
+[Not loop] Nearest distance: 0.349332 btn 1460 and 747.
+posegraph odom node 1461 added.
+posegraph odom node 1462 added.
+posegraph odom node 1463 added.
+posegraph odom node 1464 added.
+posegraph odom node 1465 added.
+posegraph odom node 1466 added.
+posegraph odom node 1467 added.
+posegraph odom node 1468 added.
+posegraph odom node 1469 added.
+posegraph odom node 1470 added.
+[Not loop] Nearest distance: 0.320142 btn 1470 and 738.
+posegraph odom node 1471 added.
+posegraph odom node 1472 added.
+posegraph odom node 1473 added.
+posegraph odom node 1474 added.
+posegraph odom node 1475 added.
+posegraph odom node 1476 added.
+posegraph odom node 1477 added.
+posegraph odom node 1478 added.
+posegraph odom node 1479 added.
+posegraph odom node 1480 added.
+[Not loop] Nearest distance: 0.287424 btn 1480 and 729.
+posegraph odom node 1481 added.
+posegraph odom node 1482 added.
+posegraph odom node 1483 added.
+posegraph odom node 1484 added.
+posegraph odom node 1485 added.
+posegraph odom node 1486 added.
+posegraph odom node 1487 added.
+posegraph odom node 1488 added.
+posegraph odom node 1489 added.
+posegraph odom node 1490 added.
+[Loop found] Nearest distance: 0.110323 btn 1490 and 723.
+Loop detected! - between 723 and 1490
+posegraph odom node 1491 added.
+[SC loop] ICP fitness test passed (0.286998 < 0.5). Add this SC loop.
+posegraph odom node 1492 added.
+posegraph odom node 1493 added.
+posegraph odom node 1494 added.
+posegraph odom node 1495 added.
+posegraph odom node 1496 added.
+posegraph odom node 1497 added.
+posegraph odom node 1498 added.
+posegraph odom node 1499 added.
+posegraph odom node 1500 added.
+[Not loop] Nearest distance: 0.238494 btn 1500 and 714.
+running isam2 optimization ...
+posegraph odom node 1501 added.
+posegraph odom node 1502 added.
+posegraph odom node 1503 added.
+posegraph odom node 1504 added.
+posegraph odom node 1505 added.
+posegraph odom node 1506 added.
+posegraph odom node 1507 added.
+posegraph odom node 1508 added.
+posegraph odom node 1509 added.
+posegraph odom node 1510 added.
+[Not loop] Nearest distance: 0.44514 btn 1510 and 801.
+posegraph odom node 1511 added.
+posegraph odom node 1512 added.
+posegraph odom node 1513 added.
+posegraph odom node 1514 added.
+posegraph odom node 1515 added.
+posegraph odom node 1516 added.
+posegraph odom node 1517 added.
+posegraph odom node 1518 added.
+posegraph odom node 1519 added.
+posegraph odom node 1520 added.
+[Not loop] Nearest distance: 0.467798 btn 1520 and 701.
+posegraph odom node 1521 added.
+posegraph odom node 1522 added.
+posegraph odom node 1523 added.
+posegraph odom node 1524 added.
+posegraph odom node 1525 added.
+posegraph odom node 1526 added.
+posegraph odom node 1527 added.
+posegraph odom node 1528 added.
+posegraph odom node 1529 added.
+posegraph odom node 1530 added.
+[Not loop] Nearest distance: 0.513443 btn 1530 and 687.
+posegraph odom node 1531 added.
+posegraph odom node 1532 added.
+posegraph odom node 1533 added.
+posegraph odom node 1534 added.
+posegraph odom node 1535 added.
+posegraph odom node 1536 added.
+posegraph odom node 1537 added.
+posegraph odom node 1538 added.
+posegraph odom node 1539 added.
+posegraph odom node 1540 added.
+[Not loop] Nearest distance: 0.410664 btn 1540 and 925.
+posegraph odom node 1541 added.
+posegraph odom node 1542 added.
+posegraph odom node 1543 added.
+posegraph odom node 1544 added.
+posegraph odom node 1545 added.
+posegraph odom node 1546 added.
+posegraph odom node 1547 added.
+posegraph odom node 1548 added.
+posegraph odom node 1549 added.
+posegraph odom node 1550 added.
+[Not loop] Nearest distance: 0.391833 btn 1550 and 569.
+posegraph odom node 1551 added.
+posegraph odom node 1552 added.
+posegraph odom node 1553 added.
+posegraph odom node 1554 added.
+posegraph odom node 1555 added.
+posegraph odom node 1556 added.
+posegraph odom node 1557 added.
+posegraph odom node 1558 added.
+posegraph odom node 1559 added.
+posegraph odom node 1560 added.
+[Not loop] Nearest distance: 0.424368 btn 1560 and 1171.
+posegraph odom node 1561 added.
+posegraph odom node 1562 added.
+posegraph odom node 1563 added.
+posegraph odom node 1564 added.
+posegraph odom node 1565 added.
+posegraph odom node 1566 added.
+posegraph odom node 1567 added.
+posegraph odom node 1568 added.
+posegraph odom node 1569 added.
+posegraph odom node 1570 added.
+[Not loop] Nearest distance: 0.46194 btn 1570 and 1119.
+posegraph odom node 1571 added.
+posegraph odom node 1572 added.
+posegraph odom node 1573 added.
+posegraph odom node 1574 added.
+posegraph odom node 1575 added.
+posegraph odom node 1576 added.
+posegraph odom node 1577 added.
+posegraph odom node 1578 added.
+posegraph odom node 1579 added.
+posegraph odom node 1580 added.
+[Not loop] Nearest distance: 0.499753 btn 1580 and 983.
+posegraph odom node 1581 added.
+posegraph odom node 1582 added.
+posegraph odom node 1583 added.
+posegraph odom node 1584 added.
+posegraph odom node 1585 added.
+posegraph odom node 1586 added.
+posegraph odom node 1587 added.
+posegraph odom node 1588 added.
+posegraph odom node 1589 added.
+posegraph odom node 1590 added.
+[Not loop] Nearest distance: 0.47236 btn 1590 and 991.
+posegraph odom node 1591 added.
+posegraph odom node 1592 added.
+posegraph odom node 1593 added.
+posegraph odom node 1594 added.
+posegraph odom node 1595 added.
+posegraph odom node 1596 added.
+posegraph odom node 1597 added.
+posegraph odom node 1598 added.
+posegraph odom node 1599 added.
+posegraph odom node 1600 added.
+[Not loop] Nearest distance: 0.438835 btn 1600 and 994.
+running isam2 optimization ...
+posegraph odom node 1601 added.
+posegraph odom node 1602 added.
+posegraph odom node 1603 added.
+posegraph odom node 1604 added.
+posegraph odom node 1605 added.
+posegraph odom node 1606 added.
+posegraph odom node 1607 added.
+posegraph odom node 1608 added.
+posegraph odom node 1609 added.
+posegraph odom node 1610 added.
+[Not loop] Nearest distance: 0.595691 btn 1610 and 159.
+posegraph odom node 1611 added.
+posegraph odom node 1612 added.
+posegraph odom node 1613 added.
+posegraph odom node 1614 added.
+posegraph odom node 1615 added.
+posegraph odom node 1616 added.
+posegraph odom node 1617 added.
+posegraph odom node 1618 added.
+posegraph odom node 1619 added.
+posegraph odom node 1620 added.
+[Not loop] Nearest distance: 0.527557 btn 1620 and 139.
+posegraph odom node 1621 added.
+posegraph odom node 1622 added.
+posegraph odom node 1623 added.
+posegraph odom node 1624 added.
+posegraph odom node 1625 added.
+posegraph odom node 1626 added.
+posegraph odom node 1627 added.
+posegraph odom node 1628 added.
+posegraph odom node 1629 added.
+posegraph odom node 1630 added.
+[Not loop] Nearest distance: 0.220367 btn 1630 and 245.
+posegraph odom node 1631 added.
+posegraph odom node 1632 added.
+posegraph odom node 1633 added.
+posegraph odom node 1634 added.
+posegraph odom node 1635 added.
+posegraph odom node 1636 added.
+posegraph odom node 1637 added.
+posegraph odom node 1638 added.
+posegraph odom node 1639 added.
+posegraph odom node 1640 added.
+[Not loop] Nearest distance: 0.274507 btn 1640 and 239.
+posegraph odom node 1641 added.
+posegraph odom node 1642 added.
+posegraph odom node 1643 added.
+posegraph odom node 1644 added.
+posegraph odom node 1645 added.
+posegraph odom node 1646 added.
+posegraph odom node 1647 added.
+posegraph odom node 1648 added.
+posegraph odom node 1649 added.
+posegraph odom node 1650 added.
+[Loop found] Nearest distance: 0.193415 btn 1650 and 231.
+Loop detected! - between 231 and 1650
+posegraph odom node 1651 added.
+[SC loop] ICP fitness test failed (4.04457 > 0.5). Reject this SC loop.
+posegraph odom node 1652 added.
+posegraph odom node 1653 added.
+posegraph odom node 1654 added.
+posegraph odom node 1655 added.
+posegraph odom node 1656 added.
+posegraph odom node 1657 added.
+posegraph odom node 1658 added.
+posegraph odom node 1659 added.
+posegraph odom node 1660 added.
+[Not loop] Nearest distance: 0.211611 btn 1660 and 225.
+posegraph odom node 1661 added.
+posegraph odom node 1662 added.
+posegraph odom node 1663 added.
+posegraph odom node 1664 added.
+posegraph odom node 1665 added.
+posegraph odom node 1666 added.
+posegraph odom node 1667 added.
+posegraph odom node 1668 added.
+posegraph odom node 1669 added.
+posegraph odom node 1670 added.
+[Not loop] Nearest distance: 0.207805 btn 1670 and 219.
+posegraph odom node 1671 added.
+posegraph odom node 1672 added.
+posegraph odom node 1673 added.
+posegraph odom node 1674 added.
+posegraph odom node 1675 added.
+posegraph odom node 1676 added.
+posegraph odom node 1677 added.
+posegraph odom node 1678 added.
+posegraph odom node 1679 added.
+posegraph odom node 1680 added.
+[Not loop] Nearest distance: 0.359525 btn 1680 and 211.
+posegraph odom node 1681 added.
+posegraph odom node 1682 added.
+posegraph odom node 1683 added.
+posegraph odom node 1684 added.
+posegraph odom node 1685 added.
+posegraph odom node 1686 added.
+posegraph odom node 1687 added.
+posegraph odom node 1688 added.
+posegraph odom node 1689 added.
+posegraph odom node 1690 added.
+[Not loop] Nearest distance: 0.58328 btn 1690 and 506.
+posegraph odom node 1691 added.
+posegraph odom node 1692 added.
+posegraph odom node 1693 added.
+posegraph odom node 1694 added.
+posegraph odom node 1695 added.
+posegraph odom node 1696 added.
+posegraph odom node 1697 added.
+posegraph odom node 1698 added.
+posegraph odom node 1699 added.
+posegraph odom node 1700 added.
+[Not loop] Nearest distance: 0.319207 btn 1700 and 194.
+running isam2 optimization ...
+posegraph odom node 1701 added.
+posegraph odom node 1702 added.
+posegraph odom node 1703 added.
+posegraph odom node 1704 added.
+posegraph odom node 1705 added.
+posegraph odom node 1706 added.
+posegraph odom node 1707 added.
+posegraph odom node 1708 added.
+posegraph odom node 1709 added.
+posegraph odom node 1710 added.
+[Not loop] Nearest distance: 0.213766 btn 1710 and 185.
+posegraph odom node 1711 added.
+posegraph odom node 1712 added.
+posegraph odom node 1713 added.
+posegraph odom node 1714 added.
+posegraph odom node 1715 added.
+posegraph odom node 1716 added.
+posegraph odom node 1717 added.
+posegraph odom node 1718 added.
+posegraph odom node 1719 added.
+posegraph odom node 1720 added.
+[Loop found] Nearest distance: 0.163076 btn 1720 and 175.
+Loop detected! - between 175 and 1720
+posegraph odom node 1721 added.
+[SC loop] ICP fitness test failed (1.07811 > 0.5). Reject this SC loop.
+posegraph odom node 1722 added.
+posegraph odom node 1723 added.
+posegraph odom node 1724 added.
+posegraph odom node 1725 added.
+posegraph odom node 1726 added.
+posegraph odom node 1727 added.
+posegraph odom node 1728 added.
+posegraph odom node 1729 added.
+posegraph odom node 1730 added.
+[Loop found] Nearest distance: 0.165081 btn 1730 and 164.
+Loop detected! - between 164 and 1730
+posegraph odom node 1731 added.
+[SC loop] ICP fitness test failed (4.17224 > 0.5). Reject this SC loop.
+posegraph odom node 1732 added.
+posegraph odom node 1733 added.
+posegraph odom node 1734 added.
+posegraph odom node 1735 added.
+posegraph odom node 1736 added.
+posegraph odom node 1737 added.
+posegraph odom node 1738 added.
+posegraph odom node 1739 added.
+posegraph odom node 1740 added.
+[Loop found] Nearest distance: 0.170368 btn 1740 and 153.
+Loop detected! - between 153 and 1740
+posegraph odom node 1741 added.
+[SC loop] ICP fitness test failed (3.00452 > 0.5). Reject this SC loop.
+posegraph odom node 1742 added.
+posegraph odom node 1743 added.
+posegraph odom node 1744 added.
+posegraph odom node 1745 added.
+posegraph odom node 1746 added.
+posegraph odom node 1747 added.
+posegraph odom node 1748 added.
+posegraph odom node 1749 added.
+posegraph odom node 1750 added.
+[Loop found] Nearest distance: 0.147693 btn 1750 and 143.
+Loop detected! - between 143 and 1750
+posegraph odom node 1751 added.
+[SC loop] ICP fitness test failed (4.8256 > 0.5). Reject this SC loop.
+posegraph odom node 1752 added.
+posegraph odom node 1753 added.
+posegraph odom node 1754 added.
+posegraph odom node 1755 added.
+posegraph odom node 1756 added.
+posegraph odom node 1757 added.
+posegraph odom node 1758 added.
+posegraph odom node 1759 added.
+posegraph odom node 1760 added.
+[Loop found] Nearest distance: 0.13236 btn 1760 and 132.
+Loop detected! - between 132 and 1760
+posegraph odom node 1761 added.
+[SC loop] ICP fitness test failed (1.24523 > 0.5). Reject this SC loop.
+posegraph odom node 1762 added.
+posegraph odom node 1763 added.
+posegraph odom node 1764 added.
+posegraph odom node 1765 added.
+posegraph odom node 1766 added.
+posegraph odom node 1767 added.
+posegraph odom node 1768 added.
+posegraph odom node 1769 added.
+posegraph odom node 1770 added.
+[Not loop] Nearest distance: 0.235848 btn 1770 and 121.
+posegraph odom node 1771 added.
+posegraph odom node 1772 added.
+posegraph odom node 1773 added.
+posegraph odom node 1774 added.
+posegraph odom node 1775 added.
+posegraph odom node 1776 added.
+posegraph odom node 1777 added.
+posegraph odom node 1778 added.
+posegraph odom node 1779 added.
+posegraph odom node 1780 added.
+[Not loop] Nearest distance: 0.309229 btn 1780 and 111.
+posegraph odom node 1781 added.
+posegraph odom node 1782 added.
+posegraph odom node 1783 added.
+posegraph odom node 1784 added.
+posegraph odom node 1785 added.
+posegraph odom node 1786 added.
+posegraph odom node 1787 added.
+posegraph odom node 1788 added.
+posegraph odom node 1789 added.
+posegraph odom node 1790 added.
+[Not loop] Nearest distance: 0.355137 btn 1790 and 100.
+posegraph odom node 1791 added.
+posegraph odom node 1792 added.
+posegraph odom node 1793 added.
+posegraph odom node 1794 added.
+posegraph odom node 1795 added.
+posegraph odom node 1796 added.
+posegraph odom node 1797 added.
+posegraph odom node 1798 added.
+posegraph odom node 1799 added.
+posegraph odom node 1800 added.
+[Not loop] Nearest distance: 0.639795 btn 1800 and 63.
+running isam2 optimization ...
+posegraph odom node 1801 added.
+posegraph odom node 1802 added.
+posegraph odom node 1803 added.
+posegraph odom node 1804 added.
+posegraph odom node 1805 added.
+posegraph odom node 1806 added.
+posegraph odom node 1807 added.
+posegraph odom node 1808 added.
+posegraph odom node 1809 added.
+posegraph odom node 1810 added.
+[Not loop] Nearest distance: 0.602612 btn 1810 and 84.
+posegraph odom node 1811 added.
+posegraph odom node 1812 added.
+posegraph odom node 1813 added.
+posegraph odom node 1814 added.
+posegraph odom node 1815 added.
+posegraph odom node 1816 added.
+posegraph odom node 1817 added.
+posegraph odom node 1818 added.
+posegraph odom node 1819 added.
+posegraph odom node 1820 added.
+[Not loop] Nearest distance: 0.392486 btn 1820 and 81.
+posegraph odom node 1821 added.
+posegraph odom node 1822 added.
+posegraph odom node 1823 added.
+posegraph odom node 1824 added.
+posegraph odom node 1825 added.
+posegraph odom node 1826 added.
+posegraph odom node 1827 added.
+posegraph odom node 1828 added.
+posegraph odom node 1829 added.
+posegraph odom node 1830 added.
+[Not loop] Nearest distance: 0.622991 btn 1830 and 1799.
+posegraph odom node 1831 added.
+posegraph odom node 1832 added.
+posegraph odom node 1833 added.
+posegraph odom node 1834 added.
+posegraph odom node 1835 added.
+posegraph odom node 1836 added.
+posegraph odom node 1837 added.
+posegraph odom node 1838 added.
+posegraph odom node 1839 added.
+posegraph odom node 1840 added.
+[Not loop] Nearest distance: 0.231978 btn 1840 and 70.
+posegraph odom node 1841 added.
+posegraph odom node 1842 added.
+posegraph odom node 1843 added.
+posegraph odom node 1844 added.
+posegraph odom node 1845 added.
+posegraph odom node 1846 added.
+posegraph odom node 1847 added.
+posegraph odom node 1848 added.
+posegraph odom node 1849 added.
+posegraph odom node 1850 added.
+[Not loop] Nearest distance: 0.61614 btn 1850 and 206.
+posegraph odom node 1851 added.
+posegraph odom node 1852 added.
+posegraph odom node 1853 added.
+posegraph odom node 1854 added.
+posegraph odom node 1855 added.
+posegraph odom node 1856 added.
+posegraph odom node 1857 added.
+posegraph odom node 1858 added.
+posegraph odom node 1859 added.
+posegraph odom node 1860 added.
+[Not loop] Nearest distance: 0.723837 btn 1860 and 433.
+posegraph odom node 1861 added.
+posegraph odom node 1862 added.
+posegraph odom node 1863 added.
+posegraph odom node 1864 added.
+posegraph odom node 1865 added.
+posegraph odom node 1866 added.
+posegraph odom node 1867 added.
+posegraph odom node 1868 added.
+posegraph odom node 1869 added.
+posegraph odom node 1870 added.
+[Not loop] Nearest distance: 0.553617 btn 1870 and 1688.
+posegraph odom node 1871 added.
+posegraph odom node 1872 added.
+posegraph odom node 1873 added.
+posegraph odom node 1874 added.
+posegraph odom node 1875 added.
+posegraph odom node 1876 added.
+posegraph odom node 1877 added.
+posegraph odom node 1878 added.
+posegraph odom node 1879 added.
+posegraph odom node 1880 added.
+[Not loop] Nearest distance: 0.57973 btn 1880 and 731.
+posegraph odom node 1881 added.
+posegraph odom node 1882 added.
+posegraph odom node 1883 added.
+posegraph odom node 1884 added.
+posegraph odom node 1885 added.
+posegraph odom node 1886 added.
+posegraph odom node 1887 added.
+posegraph odom node 1888 added.
+posegraph odom node 1889 added.
+posegraph odom node 1890 added.
+[Not loop] Nearest distance: 0.54095 btn 1890 and 731.
+posegraph odom node 1891 added.
+posegraph odom node 1892 added.
+posegraph odom node 1893 added.
+posegraph odom node 1894 added.
+posegraph odom node 1895 added.
+posegraph odom node 1896 added.
+posegraph odom node 1897 added.
+posegraph odom node 1898 added.
+posegraph odom node 1899 added.
+posegraph odom node 1900 added.
+[Not loop] Nearest distance: 0.631399 btn 1900 and 986.
+running isam2 optimization ...
+posegraph odom node 1901 added.
+posegraph odom node 1902 added.
+posegraph odom node 1903 added.
+posegraph odom node 1904 added.
+posegraph odom node 1905 added.
+posegraph odom node 1906 added.
+posegraph odom node 1907 added.
+posegraph odom node 1908 added.
+posegraph odom node 1909 added.
+posegraph odom node 1910 added.
+[Not loop] Nearest distance: 0.521675 btn 1910 and 1487.
+posegraph odom node 1911 added.
+posegraph odom node 1912 added.
+posegraph odom node 1913 added.
+posegraph odom node 1914 added.
+posegraph odom node 1915 added.
+posegraph odom node 1916 added.
+posegraph odom node 1917 added.
+posegraph odom node 1918 added.
+posegraph odom node 1919 added.
+posegraph odom node 1920 added.
+[Not loop] Nearest distance: 0.529063 btn 1920 and 1094.
+posegraph odom node 1921 added.
+posegraph odom node 1922 added.
+posegraph odom node 1923 added.
+posegraph odom node 1924 added.
+posegraph odom node 1925 added.
+posegraph odom node 1926 added.
+posegraph odom node 1927 added.
+posegraph odom node 1928 added.
+posegraph odom node 1929 added.
+posegraph odom node 1930 added.
+[Not loop] Nearest distance: 0.56577 btn 1930 and 1612.
+posegraph odom node 1931 added.
+posegraph odom node 1932 added.
+posegraph odom node 1933 added.
+posegraph odom node 1934 added.
+posegraph odom node 1935 added.
+posegraph odom node 1936 added.
+posegraph odom node 1937 added.
+posegraph odom node 1938 added.
+posegraph odom node 1939 added.
+posegraph odom node 1940 added.
+[Not loop] Nearest distance: 0.549818 btn 1940 and 1094.
+posegraph odom node 1941 added.
+posegraph odom node 1942 added.
+posegraph odom node 1943 added.
+posegraph odom node 1944 added.
+posegraph odom node 1945 added.
+posegraph odom node 1946 added.
+posegraph odom node 1947 added.
+posegraph odom node 1948 added.
+posegraph odom node 1949 added.
+posegraph odom node 1950 added.
+[Not loop] Nearest distance: 0.587039 btn 1950 and 1737.
+posegraph odom node 1951 added.
+posegraph odom node 1952 added.
+posegraph odom node 1953 added.
+posegraph odom node 1954 added.
+posegraph odom node 1955 added.
+posegraph odom node 1956 added.
+posegraph odom node 1957 added.
+posegraph odom node 1958 added.
+posegraph odom node 1959 added.
+posegraph odom node 1960 added.
+[Not loop] Nearest distance: 0.505771 btn 1960 and 989.
+posegraph odom node 1961 added.
+posegraph odom node 1962 added.
+posegraph odom node 1963 added.
+posegraph odom node 1964 added.
+posegraph odom node 1965 added.
+posegraph odom node 1966 added.
+posegraph odom node 1967 added.
+posegraph odom node 1968 added.
+posegraph odom node 1969 added.
+posegraph odom node 1970 added.
+[Not loop] Nearest distance: 0.491223 btn 1970 and 987.
+posegraph odom node 1971 added.
+posegraph odom node 1972 added.
+posegraph odom node 1973 added.
+posegraph odom node 1974 added.
+posegraph odom node 1975 added.
+posegraph odom node 1976 added.
+posegraph odom node 1977 added.
+posegraph odom node 1978 added.
+posegraph odom node 1979 added.
+posegraph odom node 1980 added.
+[Not loop] Nearest distance: 0.573775 btn 1980 and 1109.
+posegraph odom node 1981 added.
+posegraph odom node 1982 added.
+posegraph odom node 1983 added.
+posegraph odom node 1984 added.
+posegraph odom node 1985 added.
+posegraph odom node 1986 added.
+posegraph odom node 1987 added.
+posegraph odom node 1988 added.
+posegraph odom node 1989 added.
+posegraph odom node 1990 added.
+[Not loop] Nearest distance: 0.420114 btn 1990 and 668.
+posegraph odom node 1991 added.
+posegraph odom node 1992 added.
+posegraph odom node 1993 added.
+posegraph odom node 1994 added.
+posegraph odom node 1995 added.
+posegraph odom node 1996 added.
+posegraph odom node 1997 added.
+posegraph odom node 1998 added.
+posegraph odom node 1999 added.
+posegraph odom node 2000 added.
+[Not loop] Nearest distance: 0.408099 btn 2000 and 546.
+running isam2 optimization ...
+posegraph odom node 2001 added.
+posegraph odom node 2002 added.
+posegraph odom node 2003 added.
+posegraph odom node 2004 added.
+posegraph odom node 2005 added.
+posegraph odom node 2006 added.
+posegraph odom node 2007 added.
+posegraph odom node 2008 added.
+posegraph odom node 2009 added.
+posegraph odom node 2010 added.
+[Not loop] Nearest distance: 0.348635 btn 2010 and 611.
+posegraph odom node 2011 added.
+posegraph odom node 2012 added.
+posegraph odom node 2013 added.
+posegraph odom node 2014 added.
+posegraph odom node 2015 added.
+posegraph odom node 2016 added.
+posegraph odom node 2017 added.
+posegraph odom node 2018 added.
+posegraph odom node 2019 added.
+posegraph odom node 2020 added.
+[Not loop] Nearest distance: 0.33939 btn 2020 and 601.
+posegraph odom node 2021 added.
+posegraph odom node 2022 added.
+posegraph odom node 2023 added.
+posegraph odom node 2024 added.
+posegraph odom node 2025 added.
+posegraph odom node 2026 added.
+posegraph odom node 2027 added.
+posegraph odom node 2028 added.
+posegraph odom node 2029 added.
+posegraph odom node 2030 added.
+[Not loop] Nearest distance: 0.426622 btn 2030 and 585.
+posegraph odom node 2031 added.
+posegraph odom node 2032 added.
+posegraph odom node 2033 added.
+posegraph odom node 2034 added.
+posegraph odom node 2035 added.
+posegraph odom node 2036 added.
+posegraph odom node 2037 added.
+posegraph odom node 2038 added.
+posegraph odom node 2039 added.
+posegraph odom node 2040 added.
+[Not loop] Nearest distance: 0.386773 btn 2040 and 902.
+posegraph odom node 2041 added.
+posegraph odom node 2042 added.
+posegraph odom node 2043 added.
+posegraph odom node 2044 added.
+posegraph odom node 2045 added.
+posegraph odom node 2046 added.
+posegraph odom node 2047 added.
+posegraph odom node 2048 added.
+posegraph odom node 2049 added.
+posegraph odom node 2050 added.
+[Not loop] Nearest distance: 0.448706 btn 2050 and 567.
+posegraph odom node 2051 added.
+posegraph odom node 2052 added.
+posegraph odom node 2053 added.
+posegraph odom node 2054 added.
+posegraph odom node 2055 added.
+posegraph odom node 2056 added.
+posegraph odom node 2057 added.
+posegraph odom node 2058 added.
+posegraph odom node 2059 added.
+posegraph odom node 2060 added.
+[Not loop] Nearest distance: 0.505547 btn 2060 and 567.
+posegraph odom node 2061 added.
+posegraph odom node 2062 added.
+posegraph odom node 2063 added.
+posegraph odom node 2064 added.
+posegraph odom node 2065 added.
+posegraph odom node 2066 added.
+posegraph odom node 2067 added.
+posegraph odom node 2068 added.
+posegraph odom node 2069 added.
+posegraph odom node 2070 added.
+[Not loop] Nearest distance: 0.471823 btn 2070 and 654.
+posegraph odom node 2071 added.
+posegraph odom node 2072 added.
+posegraph odom node 2073 added.
+posegraph odom node 2074 added.
+posegraph odom node 2075 added.
+posegraph odom node 2076 added.
+posegraph odom node 2077 added.
+posegraph odom node 2078 added.
+posegraph odom node 2079 added.
+posegraph odom node 2080 added.
+[Not loop] Nearest distance: 0.518875 btn 2080 and 583.
+posegraph odom node 2081 added.
+posegraph odom node 2082 added.
+posegraph odom node 2083 added.
+posegraph odom node 2084 added.
+posegraph odom node 2085 added.
+posegraph odom node 2086 added.
+posegraph odom node 2087 added.
+posegraph odom node 2088 added.
+posegraph odom node 2089 added.
+posegraph odom node 2090 added.
+[Not loop] Nearest distance: 0.4679 btn 2090 and 567.
+posegraph odom node 2091 added.
+posegraph odom node 2092 added.
+posegraph odom node 2093 added.
+posegraph odom node 2094 added.
+posegraph odom node 2095 added.
+posegraph odom node 2096 added.
+posegraph odom node 2097 added.
+posegraph odom node 2098 added.
+posegraph odom node 2099 added.
+posegraph odom node 2100 added.
+[Not loop] Nearest distance: 0.431375 btn 2100 and 652.
+running isam2 optimization ...
+posegraph odom node 2101 added.
+posegraph odom node 2102 added.
+posegraph odom node 2103 added.
+posegraph odom node 2104 added.
+posegraph odom node 2105 added.
+posegraph odom node 2106 added.
+posegraph odom node 2107 added.
+posegraph odom node 2108 added.
+posegraph odom node 2109 added.
+posegraph odom node 2110 added.
+[Not loop] Nearest distance: 0.452358 btn 2110 and 597.
+posegraph odom node 2111 added.
+posegraph odom node 2112 added.
+posegraph odom node 2113 added.
+posegraph odom node 2114 added.
+posegraph odom node 2115 added.
+posegraph odom node 2116 added.
+posegraph odom node 2117 added.
+posegraph odom node 2118 added.
+posegraph odom node 2119 added.
+posegraph odom node 2120 added.
+[Not loop] Nearest distance: 0.43692 btn 2120 and 593.
+posegraph odom node 2121 added.
+posegraph odom node 2122 added.
+posegraph odom node 2123 added.
+posegraph odom node 2124 added.
+posegraph odom node 2125 added.
+posegraph odom node 2126 added.
+posegraph odom node 2127 added.
+posegraph odom node 2128 added.
+posegraph odom node 2129 added.
+posegraph odom node 2130 added.
+[Not loop] Nearest distance: 0.42453 btn 2130 and 2084.
+posegraph odom node 2131 added.
+posegraph odom node 2132 added.
+posegraph odom node 2133 added.
+posegraph odom node 2134 added.
+posegraph odom node 2135 added.
+posegraph odom node 2136 added.
+posegraph odom node 2137 added.
+posegraph odom node 2138 added.
+posegraph odom node 2139 added.
+posegraph odom node 2140 added.
+[Not loop] Nearest distance: 0.488736 btn 2140 and 562.
+posegraph odom node 2141 added.
+posegraph odom node 2142 added.
+posegraph odom node 2143 added.
+posegraph odom node 2144 added.
+posegraph odom node 2145 added.
+posegraph odom node 2146 added.
+posegraph odom node 2147 added.
+posegraph odom node 2148 added.
+posegraph odom node 2149 added.
+posegraph odom node 2150 added.
+[Not loop] Nearest distance: 0.505324 btn 2150 and 2077.
+posegraph odom node 2151 added.
+posegraph odom node 2152 added.
+posegraph odom node 2153 added.
+posegraph odom node 2154 added.
+posegraph odom node 2155 added.
+posegraph odom node 2156 added.
+posegraph odom node 2157 added.
+posegraph odom node 2158 added.
+posegraph odom node 2159 added.
+posegraph odom node 2160 added.
+[Not loop] Nearest distance: 0.471109 btn 2160 and 655.
+posegraph odom node 2161 added.
+posegraph odom node 2162 added.
+posegraph odom node 2163 added.
+posegraph odom node 2164 added.
+posegraph odom node 2165 added.
+posegraph odom node 2166 added.
+posegraph odom node 2167 added.
+posegraph odom node 2168 added.
+posegraph odom node 2169 added.
+posegraph odom node 2170 added.
+[Not loop] Nearest distance: 0.456289 btn 2170 and 579.
+posegraph odom node 2171 added.
+posegraph odom node 2172 added.
+posegraph odom node 2173 added.
+posegraph odom node 2174 added.
+posegraph odom node 2175 added.
+posegraph odom node 2176 added.
+posegraph odom node 2177 added.
+posegraph odom node 2178 added.
+posegraph odom node 2179 added.
+posegraph odom node 2180 added.
+[Not loop] Nearest distance: 0.493894 btn 2180 and 2076.
+posegraph odom node 2181 added.
+posegraph odom node 2182 added.
+posegraph odom node 2183 added.
+posegraph odom node 2184 added.
+posegraph odom node 2185 added.
+posegraph odom node 2186 added.
+posegraph odom node 2187 added.
+posegraph odom node 2188 added.
+posegraph odom node 2189 added.
+posegraph odom node 2190 added.
+[Not loop] Nearest distance: 0.426135 btn 2190 and 663.
+posegraph odom node 2191 added.
+posegraph odom node 2192 added.
+posegraph odom node 2193 added.
+posegraph odom node 2194 added.
+posegraph odom node 2195 added.
+posegraph odom node 2196 added.
+posegraph odom node 2197 added.
+posegraph odom node 2198 added.
+posegraph odom node 2199 added.
+posegraph odom node 2200 added.
+[Not loop] Nearest distance: 0.468573 btn 2200 and 2025.
+running isam2 optimization ...
+posegraph odom node 2201 added.
+posegraph odom node 2202 added.
+posegraph odom node 2203 added.
+posegraph odom node 2204 added.
+posegraph odom node 2205 added.
+posegraph odom node 2206 added.
+posegraph odom node 2207 added.
+posegraph odom node 2208 added.
+posegraph odom node 2209 added.
+posegraph odom node 2210 added.
+[Not loop] Nearest distance: 0.390159 btn 2210 and 658.
+posegraph odom node 2211 added.
+posegraph odom node 2212 added.
+posegraph odom node 2213 added.
+posegraph odom node 2214 added.
+posegraph odom node 2215 added.
+posegraph odom node 2216 added.
+posegraph odom node 2217 added.
+posegraph odom node 2218 added.
+posegraph odom node 2219 added.
+posegraph odom node 2220 added.
+[Not loop] Nearest distance: 0.609577 btn 2220 and 927.
+posegraph odom node 2221 added.
+posegraph odom node 2222 added.
+posegraph odom node 2223 added.
+posegraph odom node 2224 added.
+posegraph odom node 2225 added.
+posegraph odom node 2226 added.
+posegraph odom node 2227 added.
+posegraph odom node 2228 added.
+posegraph odom node 2229 added.
+posegraph odom node 2230 added.
+[Not loop] Nearest distance: 0.599627 btn 2230 and 866.
+posegraph odom node 2231 added.
+posegraph odom node 2232 added.
+posegraph odom node 2233 added.
+posegraph odom node 2234 added.
+posegraph odom node 2235 added.
+posegraph odom node 2236 added.
+posegraph odom node 2237 added.
+posegraph odom node 2238 added.
+posegraph odom node 2239 added.
+posegraph odom node 2240 added.
+[Not loop] Nearest distance: 0.63804 btn 2240 and 1151.
+posegraph odom node 2241 added.
+posegraph odom node 2242 added.
+posegraph odom node 2243 added.
+posegraph odom node 2244 added.
+posegraph odom node 2245 added.
+posegraph odom node 2246 added.
+posegraph odom node 2247 added.
+posegraph odom node 2248 added.
+posegraph odom node 2249 added.
+posegraph odom node 2250 added.
+[Not loop] Nearest distance: 0.546649 btn 2250 and 667.
+posegraph odom node 2251 added.
+posegraph odom node 2252 added.
+posegraph odom node 2253 added.
+posegraph odom node 2254 added.
+posegraph odom node 2255 added.
+posegraph odom node 2256 added.
+posegraph odom node 2257 added.
+posegraph odom node 2258 added.
+posegraph odom node 2259 added.
+posegraph odom node 2260 added.
+[Not loop] Nearest distance: 0.530085 btn 2260 and 585.
+posegraph odom node 2261 added.
+posegraph odom node 2262 added.
+posegraph odom node 2263 added.
+posegraph odom node 2264 added.
+posegraph odom node 2265 added.
+posegraph odom node 2266 added.
+posegraph odom node 2267 added.
+posegraph odom node 2268 added.
+posegraph odom node 2269 added.
+posegraph odom node 2270 added.
+[Not loop] Nearest distance: 0.471107 btn 2270 and 662.
+posegraph odom node 2271 added.
+posegraph odom node 2272 added.
+posegraph odom node 2273 added.
+posegraph odom node 2274 added.
+posegraph odom node 2275 added.
+posegraph odom node 2276 added.
+posegraph odom node 2277 added.
+posegraph odom node 2278 added.
+posegraph odom node 2279 added.
+posegraph odom node 2280 added.
+[Not loop] Nearest distance: 0.496764 btn 2280 and 1124.
+posegraph odom node 2281 added.
+posegraph odom node 2282 added.
+posegraph odom node 2283 added.
+posegraph odom node 2284 added.
+posegraph odom node 2285 added.
+posegraph odom node 2286 added.
+posegraph odom node 2287 added.
+posegraph odom node 2288 added.
+posegraph odom node 2289 added.
+posegraph odom node 2290 added.
+[Not loop] Nearest distance: 0.549312 btn 2290 and 1127.
+posegraph odom node 2291 added.
+posegraph odom node 2292 added.
+posegraph odom node 2293 added.
+posegraph odom node 2294 added.
+posegraph odom node 2295 added.
+posegraph odom node 2296 added.
+posegraph odom node 2297 added.
+posegraph odom node 2298 added.
+posegraph odom node 2299 added.
+posegraph odom node 2300 added.
+[Not loop] Nearest distance: 0.513433 btn 2300 and 862.
+running isam2 optimization ...
+posegraph odom node 2301 added.
+posegraph odom node 2302 added.
+posegraph odom node 2303 added.
+posegraph odom node 2304 added.
+posegraph odom node 2305 added.
+posegraph odom node 2306 added.
+posegraph odom node 2307 added.
+posegraph odom node 2308 added.
+posegraph odom node 2309 added.
+posegraph odom node 2310 added.
+[Not loop] Nearest distance: 0.473463 btn 2310 and 863.
+posegraph odom node 2311 added.
+posegraph odom node 2312 added.
+posegraph odom node 2313 added.
+posegraph odom node 2314 added.
+posegraph odom node 2315 added.
+posegraph odom node 2316 added.
+posegraph odom node 2317 added.
+posegraph odom node 2318 added.
+posegraph odom node 2319 added.
+posegraph odom node 2320 added.
+[Not loop] Nearest distance: 0.486001 btn 2320 and 853.
+posegraph odom node 2321 added.
+posegraph odom node 2322 added.
+posegraph odom node 2323 added.
+posegraph odom node 2324 added.
+posegraph odom node 2325 added.
+posegraph odom node 2326 added.
+posegraph odom node 2327 added.
+posegraph odom node 2328 added.
+posegraph odom node 2329 added.
+posegraph odom node 2330 added.
+[Not loop] Nearest distance: 0.544035 btn 2330 and 866.
+posegraph odom node 2331 added.
+posegraph odom node 2332 added.
+posegraph odom node 2333 added.
+posegraph odom node 2334 added.
+posegraph odom node 2335 added.
+posegraph odom node 2336 added.
+posegraph odom node 2337 added.
+posegraph odom node 2338 added.
+posegraph odom node 2339 added.
+posegraph odom node 2340 added.
+[Not loop] Nearest distance: 0.471697 btn 2340 and 594.
+posegraph odom node 2341 added.
+posegraph odom node 2342 added.
+posegraph odom node 2343 added.
+posegraph odom node 2344 added.
+posegraph odom node 2345 added.
+posegraph odom node 2346 added.
+posegraph odom node 2347 added.
+posegraph odom node 2348 added.
+posegraph odom node 2349 added.
+posegraph odom node 2350 added.
+[Not loop] Nearest distance: 0.502302 btn 2350 and 1150.
+posegraph odom node 2351 added.
+posegraph odom node 2352 added.
+posegraph odom node 2353 added.
+posegraph odom node 2354 added.
+posegraph odom node 2355 added.
+posegraph odom node 2356 added.
+posegraph odom node 2357 added.
+posegraph odom node 2358 added.
+posegraph odom node 2359 added.
+posegraph odom node 2360 added.
+[Not loop] Nearest distance: 0.5521 btn 2360 and 815.
+posegraph odom node 2361 added.
+posegraph odom node 2362 added.
+posegraph odom node 2363 added.
+posegraph odom node 2364 added.
+posegraph odom node 2365 added.
+posegraph odom node 2366 added.
+posegraph odom node 2367 added.
+posegraph odom node 2368 added.
+posegraph odom node 2369 added.
+posegraph odom node 2370 added.
+[Not loop] Nearest distance: 0.580848 btn 2370 and 787.
+posegraph odom node 2371 added.
+posegraph odom node 2372 added.
+posegraph odom node 2373 added.
+posegraph odom node 2374 added.
+posegraph odom node 2375 added.
+posegraph odom node 2376 added.
+posegraph odom node 2377 added.
+posegraph odom node 2378 added.
+posegraph odom node 2379 added.
+posegraph odom node 2380 added.
+[Not loop] Nearest distance: 0.541587 btn 2380 and 1100.
+posegraph odom node 2381 added.
+posegraph odom node 2382 added.
+posegraph odom node 2383 added.
+posegraph odom node 2384 added.
+posegraph odom node 2385 added.
+posegraph odom node 2386 added.
+posegraph odom node 2387 added.
+posegraph odom node 2388 added.
+posegraph odom node 2389 added.
+posegraph odom node 2390 added.
+[Not loop] Nearest distance: 0.582581 btn 2390 and 920.
+posegraph odom node 2391 added.
+posegraph odom node 2392 added.
+posegraph odom node 2393 added.
+posegraph odom node 2394 added.
+posegraph odom node 2395 added.
+posegraph odom node 2396 added.
+posegraph odom node 2397 added.
+posegraph odom node 2398 added.
+posegraph odom node 2399 added.
+posegraph odom node 2400 added.
+[Not loop] Nearest distance: 0.568564 btn 2400 and 696.
+running isam2 optimization ...
+posegraph odom node 2401 added.
+posegraph odom node 2402 added.
+posegraph odom node 2403 added.
+posegraph odom node 2404 added.
+posegraph odom node 2405 added.
+posegraph odom node 2406 added.
+posegraph odom node 2407 added.
+posegraph odom node 2408 added.
+posegraph odom node 2409 added.
+posegraph odom node 2410 added.
+[Not loop] Nearest distance: 0.558805 btn 2410 and 866.
+posegraph odom node 2411 added.
+posegraph odom node 2412 added.
+posegraph odom node 2413 added.
+posegraph odom node 2414 added.
+posegraph odom node 2415 added.
+posegraph odom node 2416 added.
+posegraph odom node 2417 added.
+posegraph odom node 2418 added.
+posegraph odom node 2419 added.
+posegraph odom node 2420 added.
+[Not loop] Nearest distance: 0.584539 btn 2420 and 1171.
+posegraph odom node 2421 added.
+posegraph odom node 2422 added.
+posegraph odom node 2423 added.
+posegraph odom node 2424 added.
+posegraph odom node 2425 added.
+posegraph odom node 2426 added.
+posegraph odom node 2427 added.
+posegraph odom node 2428 added.
+posegraph odom node 2429 added.
+posegraph odom node 2430 added.
+[Not loop] Nearest distance: 0.437261 btn 2430 and 2191.
+posegraph odom node 2431 added.
+posegraph odom node 2432 added.
+posegraph odom node 2433 added.
+posegraph odom node 2434 added.
+posegraph odom node 2435 added.
+posegraph odom node 2436 added.
+posegraph odom node 2437 added.
+posegraph odom node 2438 added.
+posegraph odom node 2439 added.
+posegraph odom node 2440 added.
+[Not loop] Nearest distance: 0.490936 btn 2440 and 2142.
+posegraph odom node 2441 added.
+posegraph odom node 2442 added.
+posegraph odom node 2443 added.
+posegraph odom node 2444 added.
+posegraph odom node 2445 added.
+posegraph odom node 2446 added.
+posegraph odom node 2447 added.
+posegraph odom node 2448 added.
+posegraph odom node 2449 added.
+posegraph odom node 2450 added.
+[Not loop] Nearest distance: 0.457654 btn 2450 and 1274.
+posegraph odom node 2451 added.
+posegraph odom node 2452 added.
+posegraph odom node 2453 added.
+posegraph odom node 2454 added.
+posegraph odom node 2455 added.
+posegraph odom node 2456 added.
+posegraph odom node 2457 added.
+posegraph odom node 2458 added.
+posegraph odom node 2459 added.
+posegraph odom node 2460 added.
+[Not loop] Nearest distance: 0.546741 btn 2460 and 1524.
+posegraph odom node 2461 added.
+posegraph odom node 2462 added.
+posegraph odom node 2463 added.
+posegraph odom node 2464 added.
+posegraph odom node 2465 added.
+posegraph odom node 2466 added.
+posegraph odom node 2467 added.
+posegraph odom node 2468 added.
+posegraph odom node 2469 added.
+posegraph odom node 2470 added.
+[Not loop] Nearest distance: 0.510071 btn 2470 and 1335.
+posegraph odom node 2471 added.
+posegraph odom node 2472 added.
+posegraph odom node 2473 added.
+posegraph odom node 2474 added.
+posegraph odom node 2475 added.
+posegraph odom node 2476 added.
+posegraph odom node 2477 added.
+posegraph odom node 2478 added.
+posegraph odom node 2479 added.
+posegraph odom node 2480 added.
+[Not loop] Nearest distance: 0.546118 btn 2480 and 1331.
+posegraph odom node 2481 added.
+posegraph odom node 2482 added.
+posegraph odom node 2483 added.
+posegraph odom node 2484 added.
+posegraph odom node 2485 added.
+posegraph odom node 2486 added.
+posegraph odom node 2487 added.
+posegraph odom node 2488 added.
+posegraph odom node 2489 added.
+posegraph odom node 2490 added.
+[Not loop] Nearest distance: 0.503772 btn 2490 and 1494.
+posegraph odom node 2491 added.
+posegraph odom node 2492 added.
+posegraph odom node 2493 added.
+posegraph odom node 2494 added.
+posegraph odom node 2495 added.
+posegraph odom node 2496 added.
+posegraph odom node 2497 added.
+posegraph odom node 2498 added.
+posegraph odom node 2499 added.
+posegraph odom node 2500 added.
+[Not loop] Nearest distance: 0.430762 btn 2500 and 1320.
+running isam2 optimization ...
+posegraph odom node 2501 added.
+posegraph odom node 2502 added.
+posegraph odom node 2503 added.
+posegraph odom node 2504 added.
+posegraph odom node 2505 added.
+posegraph odom node 2506 added.
+posegraph odom node 2507 added.
+posegraph odom node 2508 added.
+posegraph odom node 2509 added.
+posegraph odom node 2510 added.
+[Not loop] Nearest distance: 0.533156 btn 2510 and 1083.
+posegraph odom node 2511 added.
+posegraph odom node 2512 added.
+posegraph odom node 2513 added.
+posegraph odom node 2514 added.
+posegraph odom node 2515 added.
+posegraph odom node 2516 added.
+posegraph odom node 2517 added.
+posegraph odom node 2518 added.
+posegraph odom node 2519 added.
+posegraph odom node 2520 added.
+[Not loop] Nearest distance: 0.46904 btn 2520 and 1323.
+posegraph odom node 2521 added.
+posegraph odom node 2522 added.
+posegraph odom node 2523 added.
+posegraph odom node 2524 added.
+posegraph odom node 2525 added.
+posegraph odom node 2526 added.
+posegraph odom node 2527 added.
+posegraph odom node 2528 added.
+posegraph odom node 2529 added.
+posegraph odom node 2530 added.
+[Not loop] Nearest distance: 0.500848 btn 2530 and 1086.
+posegraph odom node 2531 added.
+posegraph odom node 2532 added.
+posegraph odom node 2533 added.
+posegraph odom node 2534 added.
+posegraph odom node 2535 added.
+posegraph odom node 2536 added.
+posegraph odom node 2537 added.
+posegraph odom node 2538 added.
+posegraph odom node 2539 added.
+posegraph odom node 2540 added.
+[Not loop] Nearest distance: 0.49084 btn 2540 and 1336.
+posegraph odom node 2541 added.
+posegraph odom node 2542 added.
+posegraph odom node 2543 added.
+posegraph odom node 2544 added.
+posegraph odom node 2545 added.
+posegraph odom node 2546 added.
+posegraph odom node 2547 added.
+posegraph odom node 2548 added.
+posegraph odom node 2549 added.
+posegraph odom node 2550 added.
+[Not loop] Nearest distance: 0.525345 btn 2550 and 1986.
+posegraph odom node 2551 added.
+posegraph odom node 2552 added.
+posegraph odom node 2553 added.
+posegraph odom node 2554 added.
+posegraph odom node 2555 added.
+posegraph odom node 2556 added.
+posegraph odom node 2557 added.
+posegraph odom node 2558 added.
+posegraph odom node 2559 added.
+posegraph odom node 2560 added.
+[Not loop] Nearest distance: 0.527868 btn 2560 and 828.
+posegraph odom node 2561 added.
+posegraph odom node 2562 added.
+posegraph odom node 2563 added.
+posegraph odom node 2564 added.
+posegraph odom node 2565 added.
+posegraph odom node 2566 added.
+posegraph odom node 2567 added.
+posegraph odom node 2568 added.
+posegraph odom node 2569 added.
+posegraph odom node 2570 added.
+[Not loop] Nearest distance: 0.500493 btn 2570 and 1157.
+posegraph odom node 2571 added.
+posegraph odom node 2572 added.
+posegraph odom node 2573 added.
+posegraph odom node 2574 added.
+posegraph odom node 2575 added.
+posegraph odom node 2576 added.
+posegraph odom node 2577 added.
+posegraph odom node 2578 added.
+posegraph odom node 2579 added.
+posegraph odom node 2580 added.
+[Not loop] Nearest distance: 0.415034 btn 2580 and 836.
+posegraph odom node 2581 added.
+posegraph odom node 2582 added.
+posegraph odom node 2583 added.
+posegraph odom node 2584 added.
+posegraph odom node 2585 added.
+posegraph odom node 2586 added.
+posegraph odom node 2587 added.
+posegraph odom node 2588 added.
+posegraph odom node 2589 added.
+posegraph odom node 2590 added.
+[Not loop] Nearest distance: 0.485596 btn 2590 and 639.
+posegraph odom node 2591 added.
+posegraph odom node 2592 added.
+posegraph odom node 2593 added.
+posegraph odom node 2594 added.
+posegraph odom node 2595 added.
+posegraph odom node 2596 added.
+posegraph odom node 2597 added.
+posegraph odom node 2598 added.
+posegraph odom node 2599 added.
+posegraph odom node 2600 added.
+[Not loop] Nearest distance: 0.495409 btn 2600 and 911.
+running isam2 optimization ...
+posegraph odom node 2601 added.
+posegraph odom node 2602 added.
+posegraph odom node 2603 added.
+posegraph odom node 2604 added.
+posegraph odom node 2605 added.
+posegraph odom node 2606 added.
+posegraph odom node 2607 added.
+posegraph odom node 2608 added.
+posegraph odom node 2609 added.
+posegraph odom node 2610 added.
+[Not loop] Nearest distance: 0.541112 btn 2610 and 909.
+posegraph odom node 2611 added.
+posegraph odom node 2612 added.
+posegraph odom node 2613 added.
+posegraph odom node 2614 added.
+posegraph odom node 2615 added.
+posegraph odom node 2616 added.
+posegraph odom node 2617 added.
+posegraph odom node 2618 added.
+posegraph odom node 2619 added.
+posegraph odom node 2620 added.
+[Not loop] Nearest distance: 0.570921 btn 2620 and 1355.
+posegraph odom node 2621 added.
+posegraph odom node 2622 added.
+posegraph odom node 2623 added.
+posegraph odom node 2624 added.
+posegraph odom node 2625 added.
+posegraph odom node 2626 added.
+posegraph odom node 2627 added.
+posegraph odom node 2628 added.
+posegraph odom node 2629 added.
+posegraph odom node 2630 added.
+[Not loop] Nearest distance: 0.566548 btn 2630 and 1458.
+posegraph odom node 2631 added.
+posegraph odom node 2632 added.
+posegraph odom node 2633 added.
+posegraph odom node 2634 added.
+posegraph odom node 2635 added.
+posegraph odom node 2636 added.
+posegraph odom node 2637 added.
+posegraph odom node 2638 added.
+posegraph odom node 2639 added.
+posegraph odom node 2640 added.
+[Not loop] Nearest distance: 0.531123 btn 2640 and 682.
+posegraph odom node 2641 added.
+posegraph odom node 2642 added.
+posegraph odom node 2643 added.
+posegraph odom node 2644 added.
+posegraph odom node 2645 added.
+posegraph odom node 2646 added.
+posegraph odom node 2647 added.
+posegraph odom node 2648 added.
+posegraph odom node 2649 added.
+posegraph odom node 2650 added.
+[Not loop] Nearest distance: 0.581766 btn 2650 and 731.
+posegraph odom node 2651 added.
+posegraph odom node 2652 added.
+posegraph odom node 2653 added.
+posegraph odom node 2654 added.
+posegraph odom node 2655 added.
+posegraph odom node 2656 added.
+posegraph odom node 2657 added.
+posegraph odom node 2658 added.
+posegraph odom node 2659 added.
+posegraph odom node 2660 added.
+[Not loop] Nearest distance: 0.509469 btn 2660 and 1475.
+posegraph odom node 2661 added.
+posegraph odom node 2662 added.
+posegraph odom node 2663 added.
+posegraph odom node 2664 added.
+posegraph odom node 2665 added.
+posegraph odom node 2666 added.
+posegraph odom node 2667 added.
+posegraph odom node 2668 added.
+posegraph odom node 2669 added.
+posegraph odom node 2670 added.
+[Not loop] Nearest distance: 0.50959 btn 2670 and 784.
+posegraph odom node 2671 added.
+posegraph odom node 2672 added.
+posegraph odom node 2673 added.
+posegraph odom node 2674 added.
+posegraph odom node 2675 added.
+posegraph odom node 2676 added.
+posegraph odom node 2677 added.
+posegraph odom node 2678 added.
+posegraph odom node 2679 added.
+posegraph odom node 2680 added.
+[Not loop] Nearest distance: 0.517264 btn 2680 and 2280.
+posegraph odom node 2681 added.
+posegraph odom node 2682 added.
+posegraph odom node 2683 added.
+posegraph odom node 2684 added.
+posegraph odom node 2685 added.
+posegraph odom node 2686 added.
+posegraph odom node 2687 added.
+posegraph odom node 2688 added.
+posegraph odom node 2689 added.
+posegraph odom node 2690 added.
+[Not loop] Nearest distance: 0.499302 btn 2690 and 1480.
+posegraph odom node 2691 added.
+posegraph odom node 2692 added.
+posegraph odom node 2693 added.
+posegraph odom node 2694 added.
+posegraph odom node 2695 added.
+posegraph odom node 2696 added.
+posegraph odom node 2697 added.
+posegraph odom node 2698 added.
+posegraph odom node 2699 added.
+posegraph odom node 2700 added.
+[Not loop] Nearest distance: 0.455275 btn 2700 and 1358.
+running isam2 optimization ...
+posegraph odom node 2701 added.
+posegraph odom node 2702 added.
+posegraph odom node 2703 added.
+posegraph odom node 2704 added.
+posegraph odom node 2705 added.
+posegraph odom node 2706 added.
+posegraph odom node 2707 added.
+posegraph odom node 2708 added.
+posegraph odom node 2709 added.
+posegraph odom node 2710 added.
+[Not loop] Nearest distance: 0.570535 btn 2710 and 1301.
+posegraph odom node 2711 added.
+posegraph odom node 2712 added.
+posegraph odom node 2713 added.
+posegraph odom node 2714 added.
+posegraph odom node 2715 added.
+posegraph odom node 2716 added.
+posegraph odom node 2717 added.
+posegraph odom node 2718 added.
+posegraph odom node 2719 added.
+posegraph odom node 2720 added.
+[Not loop] Nearest distance: 0.546613 btn 2720 and 1104.
+posegraph odom node 2721 added.
+posegraph odom node 2722 added.
+posegraph odom node 2723 added.
+posegraph odom node 2724 added.
+posegraph odom node 2725 added.
+posegraph odom node 2726 added.
+posegraph odom node 2727 added.
+posegraph odom node 2728 added.
+posegraph odom node 2729 added.
+posegraph odom node 2730 added.
+[Not loop] Nearest distance: 0.592513 btn 2730 and 504.
+posegraph odom node 2731 added.
+posegraph odom node 2732 added.
+posegraph odom node 2733 added.
+posegraph odom node 2734 added.
+posegraph odom node 2735 added.
+posegraph odom node 2736 added.
+posegraph odom node 2737 added.
+posegraph odom node 2738 added.
+posegraph odom node 2739 added.
+posegraph odom node 2740 added.
+[Not loop] Nearest distance: 0.592915 btn 2740 and 505.
+posegraph odom node 2741 added.
+posegraph odom node 2742 added.
+posegraph odom node 2743 added.
+posegraph odom node 2744 added.
+posegraph odom node 2745 added.
+posegraph odom node 2746 added.
+posegraph odom node 2747 added.
+posegraph odom node 2748 added.
+posegraph odom node 2749 added.
+posegraph odom node 2750 added.
+[Not loop] Nearest distance: 0.592176 btn 2750 and 1690.
+posegraph odom node 2751 added.
+posegraph odom node 2752 added.
+posegraph odom node 2753 added.
+posegraph odom node 2754 added.
+posegraph odom node 2755 added.
+posegraph odom node 2756 added.
+posegraph odom node 2757 added.
+posegraph odom node 2758 added.
+posegraph odom node 2759 added.
+posegraph odom node 2760 added.
+[Not loop] Nearest distance: 0.594084 btn 2760 and 729.
+posegraph odom node 2761 added.
+posegraph odom node 2762 added.
+posegraph odom node 2763 added.
+posegraph odom node 2764 added.
+posegraph odom node 2765 added.
+posegraph odom node 2766 added.
+posegraph odom node 2767 added.
+posegraph odom node 2768 added.
+posegraph odom node 2769 added.
+posegraph odom node 2770 added.
+[Not loop] Nearest distance: 0.502598 btn 2770 and 2685.
+posegraph odom node 2771 added.
+posegraph odom node 2772 added.
+posegraph odom node 2773 added.
+posegraph odom node 2774 added.
+posegraph odom node 2775 added.
+posegraph odom node 2776 added.
+posegraph odom node 2777 added.
+posegraph odom node 2778 added.
+posegraph odom node 2779 added.
+posegraph odom node 2780 added.
+[Not loop] Nearest distance: 0.467451 btn 2780 and 2686.
+posegraph odom node 2781 added.
+posegraph odom node 2782 added.
+posegraph odom node 2783 added.
+posegraph odom node 2784 added.
+posegraph odom node 2785 added.
+posegraph odom node 2786 added.
+posegraph odom node 2787 added.
+posegraph odom node 2788 added.
+posegraph odom node 2789 added.
+posegraph odom node 2790 added.
+[Not loop] Nearest distance: 0.54091 btn 2790 and 2657.
+posegraph odom node 2791 added.
+posegraph odom node 2792 added.
+posegraph odom node 2793 added.
+posegraph odom node 2794 added.
+posegraph odom node 2795 added.
+posegraph odom node 2796 added.
+posegraph odom node 2797 added.
+posegraph odom node 2798 added.
+posegraph odom node 2799 added.
+posegraph odom node 2800 added.
+[Not loop] Nearest distance: 0.582529 btn 2800 and 2285.
+running isam2 optimization ...
+posegraph odom node 2801 added.
+posegraph odom node 2802 added.
+posegraph odom node 2803 added.
+posegraph odom node 2804 added.
+posegraph odom node 2805 added.
+posegraph odom node 2806 added.
+posegraph odom node 2807 added.
+posegraph odom node 2808 added.
+posegraph odom node 2809 added.
+posegraph odom node 2810 added.
+[Not loop] Nearest distance: 0.460548 btn 2810 and 2693.
+posegraph odom node 2811 added.
+posegraph odom node 2812 added.
+posegraph odom node 2813 added.
+posegraph odom node 2814 added.
+posegraph odom node 2815 added.
+posegraph odom node 2816 added.
+posegraph odom node 2817 added.
+posegraph odom node 2818 added.
+posegraph odom node 2819 added.
+posegraph odom node 2820 added.
+[Not loop] Nearest distance: 0.516263 btn 2820 and 435.
+posegraph odom node 2821 added.
+posegraph odom node 2822 added.
+posegraph odom node 2823 added.
+posegraph odom node 2824 added.
+posegraph odom node 2825 added.
+posegraph odom node 2826 added.
+posegraph odom node 2827 added.
+posegraph odom node 2828 added.
+posegraph odom node 2829 added.
+posegraph odom node 2830 added.
+[Not loop] Nearest distance: 0.613855 btn 2830 and 1518.
+posegraph odom node 2831 added.
+posegraph odom node 2832 added.
+posegraph odom node 2833 added.
+posegraph odom node 2834 added.
+posegraph odom node 2835 added.
+posegraph odom node 2836 added.
+posegraph odom node 2837 added.
+posegraph odom node 2838 added.
+posegraph odom node 2839 added.
+posegraph odom node 2840 added.
+[Not loop] Nearest distance: 0.501386 btn 2840 and 2692.
+posegraph odom node 2841 added.
+posegraph odom node 2842 added.
+posegraph odom node 2843 added.
+posegraph odom node 2844 added.
+posegraph odom node 2845 added.
+posegraph odom node 2846 added.
+posegraph odom node 2847 added.
+posegraph odom node 2848 added.
+posegraph odom node 2849 added.
+posegraph odom node 2850 added.
+[Not loop] Nearest distance: 0.62111 btn 2850 and 153.
+posegraph odom node 2851 added.
+posegraph odom node 2852 added.
+posegraph odom node 2853 added.
+posegraph odom node 2854 added.
+posegraph odom node 2855 added.
+posegraph odom node 2856 added.
+posegraph odom node 2857 added.
+posegraph odom node 2858 added.
+posegraph odom node 2859 added.
+posegraph odom node 2860 added.
+[Not loop] Nearest distance: 0.591685 btn 2860 and 1871.
+posegraph odom node 2861 added.
+posegraph odom node 2862 added.
+posegraph odom node 2863 added.
+posegraph odom node 2864 added.
+posegraph odom node 2865 added.
+posegraph odom node 2866 added.
+posegraph odom node 2867 added.
+posegraph odom node 2868 added.
+posegraph odom node 2869 added.
+posegraph odom node 2870 added.
+[Not loop] Nearest distance: 0.491674 btn 2870 and 148.
+posegraph odom node 2871 added.
+posegraph odom node 2872 added.
+posegraph odom node 2873 added.
+posegraph odom node 2874 added.
+posegraph odom node 2875 added.
+posegraph odom node 2876 added.
+posegraph odom node 2877 added.
+posegraph odom node 2878 added.
+posegraph odom node 2879 added.
+posegraph odom node 2880 added.
+[Not loop] Nearest distance: 0.545621 btn 2880 and 152.
+posegraph odom node 2881 added.
+posegraph odom node 2882 added.
+posegraph odom node 2883 added.
+posegraph odom node 2884 added.
+posegraph odom node 2885 added.
+posegraph odom node 2886 added.
+posegraph odom node 2887 added.
+posegraph odom node 2888 added.
+posegraph odom node 2889 added.
+posegraph odom node 2890 added.
+[Not loop] Nearest distance: 0.546222 btn 2890 and 153.
+posegraph odom node 2891 added.
+posegraph odom node 2892 added.
+posegraph odom node 2893 added.
+posegraph odom node 2894 added.
+posegraph odom node 2895 added.
+posegraph odom node 2896 added.
+posegraph odom node 2897 added.
+posegraph odom node 2898 added.
+posegraph odom node 2899 added.
+posegraph odom node 2900 added.
+[Not loop] Nearest distance: 0.543718 btn 2900 and 156.
+running isam2 optimization ...
+posegraph odom node 2901 added.
+posegraph odom node 2902 added.
+posegraph odom node 2903 added.
+posegraph odom node 2904 added.
+posegraph odom node 2905 added.
+posegraph odom node 2906 added.
+posegraph odom node 2907 added.
+posegraph odom node 2908 added.
+posegraph odom node 2909 added.
+posegraph odom node 2910 added.
+[Not loop] Nearest distance: 0.722927 btn 2910 and 1881.
+posegraph odom node 2911 added.
+posegraph odom node 2912 added.
+posegraph odom node 2913 added.
+posegraph odom node 2914 added.
+posegraph odom node 2915 added.
+posegraph odom node 2916 added.
+posegraph odom node 2917 added.
+posegraph odom node 2918 added.
+posegraph odom node 2919 added.
+posegraph odom node 2920 added.
+[Not loop] Nearest distance: 0.651907 btn 2920 and 1571.
+posegraph odom node 2921 added.
+posegraph odom node 2922 added.
+posegraph odom node 2923 added.
+posegraph odom node 2924 added.
+posegraph odom node 2925 added.
+posegraph odom node 2926 added.
+posegraph odom node 2927 added.
+posegraph odom node 2928 added.
+posegraph odom node 2929 added.
+posegraph odom node 2930 added.
+[Not loop] Nearest distance: 0.61171 btn 2930 and 1749.
+posegraph odom node 2931 added.
+posegraph odom node 2932 added.
+posegraph odom node 2933 added.
+posegraph odom node 2934 added.
+posegraph odom node 2935 added.
+posegraph odom node 2936 added.
+posegraph odom node 2937 added.
+posegraph odom node 2938 added.
+posegraph odom node 2939 added.
+posegraph odom node 2940 added.
+[Not loop] Nearest distance: 0.594107 btn 2940 and 145.
+posegraph odom node 2941 added.
+posegraph odom node 2942 added.
+posegraph odom node 2943 added.
+posegraph odom node 2944 added.
+posegraph odom node 2945 added.
+posegraph odom node 2946 added.
+posegraph odom node 2947 added.
+posegraph odom node 2948 added.
+posegraph odom node 2949 added.
+posegraph odom node 2950 added.
+[Not loop] Nearest distance: 0.606305 btn 2950 and 153.
+posegraph odom node 2951 added.
+posegraph odom node 2952 added.
+posegraph odom node 2953 added.
+posegraph odom node 2954 added.
+posegraph odom node 2955 added.
+posegraph odom node 2956 added.
+posegraph odom node 2957 added.
+posegraph odom node 2958 added.
+posegraph odom node 2959 added.
+posegraph odom node 2960 added.
+[Not loop] Nearest distance: 0.585116 btn 2960 and 429.
+posegraph odom node 2961 added.
+posegraph odom node 2962 added.
+posegraph odom node 2963 added.
+posegraph odom node 2964 added.
+posegraph odom node 2965 added.
+posegraph odom node 2966 added.
+posegraph odom node 2967 added.
+posegraph odom node 2968 added.
+posegraph odom node 2969 added.
+posegraph odom node 2970 added.
+[Not loop] Nearest distance: 0.674516 btn 2970 and 429.
+posegraph odom node 2971 added.
+posegraph odom node 2972 added.
+posegraph odom node 2973 added.
+posegraph odom node 2974 added.
+posegraph odom node 2975 added.
+posegraph odom node 2976 added.
+posegraph odom node 2977 added.
+posegraph odom node 2978 added.
+posegraph odom node 2979 added.
+posegraph odom node 2980 added.
+[Not loop] Nearest distance: 0.588365 btn 2980 and 300.
+posegraph odom node 2981 added.
+posegraph odom node 2982 added.
+posegraph odom node 2983 added.
+posegraph odom node 2984 added.
+posegraph odom node 2985 added.
+posegraph odom node 2986 added.
+posegraph odom node 2987 added.
+posegraph odom node 2988 added.
+posegraph odom node 2989 added.
+posegraph odom node 2990 added.
+[Not loop] Nearest distance: 0.61364 btn 2990 and 1713.
+posegraph odom node 2991 added.
+posegraph odom node 2992 added.
+posegraph odom node 2993 added.
+posegraph odom node 2994 added.
+posegraph odom node 2995 added.
+posegraph odom node 2996 added.
+posegraph odom node 2997 added.
+posegraph odom node 2998 added.
+posegraph odom node 2999 added.
+posegraph odom node 3000 added.
+[Not loop] Nearest distance: 0.582412 btn 3000 and 2517.
+running isam2 optimization ...
+posegraph odom node 3001 added.
+posegraph odom node 3002 added.
+posegraph odom node 3003 added.
+posegraph odom node 3004 added.
+posegraph odom node 3005 added.
+posegraph odom node 3006 added.
+posegraph odom node 3007 added.
+posegraph odom node 3008 added.
+posegraph odom node 3009 added.
+posegraph odom node 3010 added.
+[Not loop] Nearest distance: 0.550489 btn 3010 and 1090.
+posegraph odom node 3011 added.
+posegraph odom node 3012 added.
+posegraph odom node 3013 added.
+posegraph odom node 3014 added.
+posegraph odom node 3015 added.
+posegraph odom node 3016 added.
+posegraph odom node 3017 added.
+posegraph odom node 3018 added.
+posegraph odom node 3019 added.
+posegraph odom node 3020 added.
+[Not loop] Nearest distance: 0.606979 btn 3020 and 2501.
+posegraph odom node 3021 added.
+posegraph odom node 3022 added.
+posegraph odom node 3023 added.
+posegraph odom node 3024 added.
+posegraph odom node 3025 added.
+posegraph odom node 3026 added.
+posegraph odom node 3027 added.
+posegraph odom node 3028 added.
+posegraph odom node 3029 added.
+posegraph odom node 3030 added.
+[Not loop] Nearest distance: 0.58815 btn 3030 and 477.
+posegraph odom node 3031 added.
+posegraph odom node 3032 added.
+posegraph odom node 3033 added.
+posegraph odom node 3034 added.
+posegraph odom node 3035 added.
+posegraph odom node 3036 added.
+posegraph odom node 3037 added.
+posegraph odom node 3038 added.
+posegraph odom node 3039 added.
+posegraph odom node 3040 added.
+[Not loop] Nearest distance: 0.589619 btn 3040 and 493.
+posegraph odom node 3041 added.
+posegraph odom node 3042 added.
+posegraph odom node 3043 added.
+posegraph odom node 3044 added.
+posegraph odom node 3045 added.
+posegraph odom node 3046 added.
+posegraph odom node 3047 added.
+posegraph odom node 3048 added.
+posegraph odom node 3049 added.
+posegraph odom node 3050 added.
+[Not loop] Nearest distance: 0.610417 btn 3050 and 1023.
+posegraph odom node 3051 added.
+posegraph odom node 3052 added.
+posegraph odom node 3053 added.
+posegraph odom node 3054 added.
+posegraph odom node 3055 added.
+posegraph odom node 3056 added.
+posegraph odom node 3057 added.
+posegraph odom node 3058 added.
+posegraph odom node 3059 added.
+posegraph odom node 3060 added.
+[Not loop] Nearest distance: 0.564928 btn 3060 and 429.
+posegraph odom node 3061 added.
+posegraph odom node 3062 added.
+posegraph odom node 3063 added.
+posegraph odom node 3064 added.
+posegraph odom node 3065 added.
+posegraph odom node 3066 added.
+posegraph odom node 3067 added.
+posegraph odom node 3068 added.
+posegraph odom node 3069 added.
+posegraph odom node 3070 added.
+[Not loop] Nearest distance: 0.498352 btn 3070 and 1084.
+posegraph odom node 3071 added.
+posegraph odom node 3072 added.
+posegraph odom node 3073 added.
+posegraph odom node 3074 added.
+posegraph odom node 3075 added.
+posegraph odom node 3076 added.
+posegraph odom node 3077 added.
+posegraph odom node 3078 added.
+posegraph odom node 3079 added.
+posegraph odom node 3080 added.
+[Not loop] Nearest distance: 0.520753 btn 3080 and 1396.
+posegraph odom node 3081 added.
+posegraph odom node 3082 added.
+posegraph odom node 3083 added.
+posegraph odom node 3084 added.
+posegraph odom node 3085 added.
+posegraph odom node 3086 added.
+posegraph odom node 3087 added.
+posegraph odom node 3088 added.
+posegraph odom node 3089 added.
+posegraph odom node 3090 added.
+[Not loop] Nearest distance: 0.511933 btn 3090 and 2042.
+posegraph odom node 3091 added.
+posegraph odom node 3092 added.
+posegraph odom node 3093 added.
+posegraph odom node 3094 added.
+posegraph odom node 3095 added.
+posegraph odom node 3096 added.
+posegraph odom node 3097 added.
+posegraph odom node 3098 added.
+posegraph odom node 3099 added.
+posegraph odom node 3100 added.
+[Not loop] Nearest distance: 0.465615 btn 3100 and 572.
+running isam2 optimization ...
+posegraph odom node 3101 added.
+posegraph odom node 3102 added.
+posegraph odom node 3103 added.
+posegraph odom node 3104 added.
+posegraph odom node 3105 added.
+posegraph odom node 3106 added.
+posegraph odom node 3107 added.
+posegraph odom node 3108 added.
+posegraph odom node 3109 added.
+posegraph odom node 3110 added.
+[Not loop] Nearest distance: 0.424239 btn 3110 and 659.
+posegraph odom node 3111 added.
+posegraph odom node 3112 added.
+posegraph odom node 3113 added.
+posegraph odom node 3114 added.
+posegraph odom node 3115 added.
+posegraph odom node 3116 added.
+posegraph odom node 3117 added.
+posegraph odom node 3118 added.
+posegraph odom node 3119 added.
+posegraph odom node 3120 added.
+[Not loop] Nearest distance: 0.402856 btn 3120 and 1209.
+posegraph odom node 3121 added.
+posegraph odom node 3122 added.
+posegraph odom node 3123 added.
+posegraph odom node 3124 added.
+posegraph odom node 3125 added.
+posegraph odom node 3126 added.
+posegraph odom node 3127 added.
+posegraph odom node 3128 added.
+posegraph odom node 3129 added.
+posegraph odom node 3130 added.
+[Not loop] Nearest distance: 0.410246 btn 3130 and 1208.
+posegraph odom node 3131 added.
+posegraph odom node 3132 added.
+posegraph odom node 3133 added.
+posegraph odom node 3134 added.
+posegraph odom node 3135 added.
+posegraph odom node 3136 added.
+posegraph odom node 3137 added.
+posegraph odom node 3138 added.
+posegraph odom node 3139 added.
+posegraph odom node 3140 added.
+[Not loop] Nearest distance: 0.356816 btn 3140 and 2199.
+posegraph odom node 3141 added.
+posegraph odom node 3142 added.
+posegraph odom node 3143 added.
+posegraph odom node 3144 added.
+posegraph odom node 3145 added.
+posegraph odom node 3146 added.
+posegraph odom node 3147 added.
+posegraph odom node 3148 added.
+posegraph odom node 3149 added.
+posegraph odom node 3150 added.
+[Not loop] Nearest distance: 0.35967 btn 3150 and 611.
+posegraph odom node 3151 added.
+posegraph odom node 3152 added.
+posegraph odom node 3153 added.
+posegraph odom node 3154 added.
+posegraph odom node 3155 added.
+posegraph odom node 3156 added.
+posegraph odom node 3157 added.
+posegraph odom node 3158 added.
+posegraph odom node 3159 added.
+posegraph odom node 3160 added.
+[Not loop] Nearest distance: 0.547949 btn 3160 and 2157.
+posegraph odom node 3161 added.
+posegraph odom node 3162 added.
+posegraph odom node 3163 added.
+posegraph odom node 3164 added.
+posegraph odom node 3165 added.
+posegraph odom node 3166 added.
+posegraph odom node 3167 added.
+posegraph odom node 3168 added.
+posegraph odom node 3169 added.
+posegraph odom node 3170 added.
+[Not loop] Nearest distance: 0.453587 btn 3170 and 967.
+posegraph odom node 3171 added.
+posegraph odom node 3172 added.
+posegraph odom node 3173 added.
+posegraph odom node 3174 added.
+posegraph odom node 3175 added.
+posegraph odom node 3176 added.
+posegraph odom node 3177 added.
+posegraph odom node 3178 added.
+posegraph odom node 3179 added.
+posegraph odom node 3180 added.
+[Not loop] Nearest distance: 0.470062 btn 3180 and 909.
+posegraph odom node 3181 added.
+posegraph odom node 3182 added.
+posegraph odom node 3183 added.
+posegraph odom node 3184 added.
+posegraph odom node 3185 added.
+posegraph odom node 3186 added.
+posegraph odom node 3187 added.
+posegraph odom node 3188 added.
+posegraph odom node 3189 added.
+posegraph odom node 3190 added.
+[Not loop] Nearest distance: 0.522406 btn 3190 and 2828.
+posegraph odom node 3191 added.
+posegraph odom node 3192 added.
+posegraph odom node 3193 added.
+posegraph odom node 3194 added.
+posegraph odom node 3195 added.
+posegraph odom node 3196 added.
+posegraph odom node 3197 added.
+posegraph odom node 3198 added.
+posegraph odom node 3199 added.
+posegraph odom node 3200 added.
+[Not loop] Nearest distance: 0.456589 btn 3200 and 2045.
+running isam2 optimization ...
+posegraph odom node 3201 added.
+posegraph odom node 3202 added.
+posegraph odom node 3203 added.
+posegraph odom node 3204 added.
+posegraph odom node 3205 added.
+posegraph odom node 3206 added.
+posegraph odom node 3207 added.
+posegraph odom node 3208 added.
+posegraph odom node 3209 added.
+posegraph odom node 3210 added.
+[Not loop] Nearest distance: 0.440697 btn 3210 and 2100.
+posegraph odom node 3211 added.
+posegraph odom node 3212 added.
+posegraph odom node 3213 added.
+posegraph odom node 3214 added.
+posegraph odom node 3215 added.
+posegraph odom node 3216 added.
+posegraph odom node 3217 added.
+posegraph odom node 3218 added.
+posegraph odom node 3219 added.
+posegraph odom node 3220 added.
+[Not loop] Nearest distance: 0.436012 btn 3220 and 2102.
+posegraph odom node 3221 added.
+posegraph odom node 3222 added.
+posegraph odom node 3223 added.
+posegraph odom node 3224 added.
+posegraph odom node 3225 added.
+posegraph odom node 3226 added.
+posegraph odom node 3227 added.
+posegraph odom node 3228 added.
+posegraph odom node 3229 added.
+posegraph odom node 3230 added.
+[Not loop] Nearest distance: 0.362707 btn 3230 and 1207.
+posegraph odom node 3231 added.
+posegraph odom node 3232 added.
+posegraph odom node 3233 added.
+posegraph odom node 3234 added.
+posegraph odom node 3235 added.
+posegraph odom node 3236 added.
+posegraph odom node 3237 added.
+posegraph odom node 3238 added.
+posegraph odom node 3239 added.
+posegraph odom node 3240 added.
+[Not loop] Nearest distance: 0.359225 btn 3240 and 2025.
+posegraph odom node 3241 added.
+posegraph odom node 3242 added.
+posegraph odom node 3243 added.
+posegraph odom node 3244 added.
+posegraph odom node 3245 added.
+posegraph odom node 3246 added.
+posegraph odom node 3247 added.
+posegraph odom node 3248 added.
+posegraph odom node 3249 added.
+posegraph odom node 3250 added.
+[Not loop] Nearest distance: 0.444127 btn 3250 and 2159.
+posegraph odom node 3251 added.
+posegraph odom node 3252 added.
+posegraph odom node 3253 added.
+posegraph odom node 3254 added.
+posegraph odom node 3255 added.
+posegraph odom node 3256 added.
+posegraph odom node 3257 added.
+posegraph odom node 3258 added.
+posegraph odom node 3259 added.
+posegraph odom node 3260 added.
+[Not loop] Nearest distance: 0.45283 btn 3260 and 2038.
+posegraph odom node 3261 added.
+posegraph odom node 3262 added.
+posegraph odom node 3263 added.
+posegraph odom node 3264 added.
+posegraph odom node 3265 added.
+posegraph odom node 3266 added.
+posegraph odom node 3267 added.
+posegraph odom node 3268 added.
+posegraph odom node 3269 added.
+posegraph odom node 3270 added.
+[Not loop] Nearest distance: 0.48638 btn 3270 and 2078.
+posegraph odom node 3271 added.
+posegraph odom node 3272 added.
+posegraph odom node 3273 added.
+posegraph odom node 3274 added.
+posegraph odom node 3275 added.
+posegraph odom node 3276 added.
+posegraph odom node 3277 added.
+posegraph odom node 3278 added.
+posegraph odom node 3279 added.
+posegraph odom node 3280 added.
+[Not loop] Nearest distance: 0.522117 btn 3280 and 1285.
+posegraph odom node 3281 added.
+posegraph odom node 3282 added.
+posegraph odom node 3283 added.
+posegraph odom node 3284 added.
+posegraph odom node 3285 added.
+posegraph odom node 3286 added.
+posegraph odom node 3287 added.
+posegraph odom node 3288 added.
+posegraph odom node 3289 added.
+posegraph odom node 3290 added.
+[Not loop] Nearest distance: 0.487972 btn 3290 and 660.
+posegraph odom node 3291 added.
+posegraph odom node 3292 added.
+posegraph odom node 3293 added.
+posegraph odom node 3294 added.
+posegraph odom node 3295 added.
+posegraph odom node 3296 added.
+posegraph odom node 3297 added.
+posegraph odom node 3298 added.
+posegraph odom node 3299 added.
+posegraph odom node 3300 added.
+[Not loop] Nearest distance: 0.495481 btn 3300 and 697.
+running isam2 optimization ...
+posegraph odom node 3301 added.
+posegraph odom node 3302 added.
+posegraph odom node 3303 added.
+posegraph odom node 3304 added.
+posegraph odom node 3305 added.
+posegraph odom node 3306 added.
+posegraph odom node 3307 added.
+posegraph odom node 3308 added.
+posegraph odom node 3309 added.
+posegraph odom node 3310 added.
+[Not loop] Nearest distance: 0.413013 btn 3310 and 2074.
+posegraph odom node 3311 added.
+posegraph odom node 3312 added.
+posegraph odom node 3313 added.
+posegraph odom node 3314 added.
+posegraph odom node 3315 added.
+posegraph odom node 3316 added.
+posegraph odom node 3317 added.
+posegraph odom node 3318 added.
+posegraph odom node 3319 added.
+posegraph odom node 3320 added.
+[Not loop] Nearest distance: 0.530103 btn 3320 and 2078.
+posegraph odom node 3321 added.
+posegraph odom node 3322 added.
+posegraph odom node 3323 added.
+posegraph odom node 3324 added.
+posegraph odom node 3325 added.
+posegraph odom node 3326 added.
+posegraph odom node 3327 added.
+posegraph odom node 3328 added.
+posegraph odom node 3329 added.
+posegraph odom node 3330 added.
+[Not loop] Nearest distance: 0.399 btn 3330 and 603.
+posegraph odom node 3331 added.
+posegraph odom node 3332 added.
+posegraph odom node 3333 added.
+posegraph odom node 3334 added.
+posegraph odom node 3335 added.
+posegraph odom node 3336 added.
+posegraph odom node 3337 added.
+posegraph odom node 3338 added.
+posegraph odom node 3339 added.
+posegraph odom node 3340 added.
+[Not loop] Nearest distance: 0.396866 btn 3340 and 2201.
+posegraph odom node 3341 added.
+posegraph odom node 3342 added.
+posegraph odom node 3343 added.
+posegraph odom node 3344 added.
+posegraph odom node 3345 added.
+posegraph odom node 3346 added.
+posegraph odom node 3347 added.
+posegraph odom node 3348 added.
+posegraph odom node 3349 added.
+posegraph odom node 3350 added.
+[Not loop] Nearest distance: 0.454091 btn 3350 and 685.
+posegraph odom node 3351 added.
+posegraph odom node 3352 added.
+posegraph odom node 3353 added.
+posegraph odom node 3354 added.
+posegraph odom node 3355 added.
+posegraph odom node 3356 added.
+posegraph odom node 3357 added.
+posegraph odom node 3358 added.
+posegraph odom node 3359 added.
+posegraph odom node 3360 added.
+[Not loop] Nearest distance: 0.499886 btn 3360 and 1353.
+posegraph odom node 3361 added.
+posegraph odom node 3362 added.
+posegraph odom node 3363 added.
+posegraph odom node 3364 added.
+posegraph odom node 3365 added.
+posegraph odom node 3366 added.
+posegraph odom node 3367 added.
+posegraph odom node 3368 added.
+posegraph odom node 3369 added.
+posegraph odom node 3370 added.
+[Not loop] Nearest distance: 0.528891 btn 3370 and 2160.
+posegraph odom node 3371 added.
+posegraph odom node 3372 added.
+posegraph odom node 3373 added.
+posegraph odom node 3374 added.
+posegraph odom node 3375 added.
+posegraph odom node 3376 added.
+posegraph odom node 3377 added.
+posegraph odom node 3378 added.
+posegraph odom node 3379 added.
+posegraph odom node 3380 added.
+[Not loop] Nearest distance: 0.488755 btn 3380 and 3162.
+posegraph odom node 3381 added.
+posegraph odom node 3382 added.
+posegraph odom node 3383 added.
+posegraph odom node 3384 added.
+posegraph odom node 3385 added.
+posegraph odom node 3386 added.
+posegraph odom node 3387 added.
+posegraph odom node 3388 added.
+posegraph odom node 3389 added.
+posegraph odom node 3390 added.
+[Not loop] Nearest distance: 0.508404 btn 3390 and 3185.
+posegraph odom node 3391 added.
+posegraph odom node 3392 added.
+posegraph odom node 3393 added.
+posegraph odom node 3394 added.
+posegraph odom node 3395 added.
+posegraph odom node 3396 added.
+posegraph odom node 3397 added.
+posegraph odom node 3398 added.
+posegraph odom node 3399 added.
+posegraph odom node 3400 added.
+[Not loop] Nearest distance: 0.571503 btn 3400 and 2077.
+running isam2 optimization ...
+posegraph odom node 3401 added.
+posegraph odom node 3402 added.
+posegraph odom node 3403 added.
+posegraph odom node 3404 added.
+posegraph odom node 3405 added.
+posegraph odom node 3406 added.
+posegraph odom node 3407 added.
+posegraph odom node 3408 added.
+posegraph odom node 3409 added.
+posegraph odom node 3410 added.
+[Not loop] Nearest distance: 0.514605 btn 3410 and 1556.
+posegraph odom node 3411 added.
+posegraph odom node 3412 added.
+posegraph odom node 3413 added.
+posegraph odom node 3414 added.
+posegraph odom node 3415 added.
+posegraph odom node 3416 added.
+posegraph odom node 3417 added.
+posegraph odom node 3418 added.
+posegraph odom node 3419 added.
+posegraph odom node 3420 added.
+[Not loop] Nearest distance: 0.520154 btn 3420 and 2535.
+posegraph odom node 3421 added.
+posegraph odom node 3422 added.
+posegraph odom node 3423 added.
+posegraph odom node 3424 added.
+posegraph odom node 3425 added.
+posegraph odom node 3426 added.
+posegraph odom node 3427 added.
+posegraph odom node 3428 added.
+posegraph odom node 3429 added.
+posegraph odom node 3430 added.
+[Not loop] Nearest distance: 0.542867 btn 3430 and 1491.
+posegraph odom node 3431 added.
+posegraph odom node 3432 added.
+posegraph odom node 3433 added.
+posegraph odom node 3434 added.
+posegraph odom node 3435 added.
+posegraph odom node 3436 added.
+posegraph odom node 3437 added.
+posegraph odom node 3438 added.
+posegraph odom node 3439 added.
+posegraph odom node 3440 added.
+[Not loop] Nearest distance: 0.594071 btn 3440 and 2536.
+posegraph odom node 3441 added.
+posegraph odom node 3442 added.
+posegraph odom node 3443 added.
+posegraph odom node 3444 added.
+posegraph odom node 3445 added.
+posegraph odom node 3446 added.
+posegraph odom node 3447 added.
+posegraph odom node 3448 added.
+posegraph odom node 3449 added.
+posegraph odom node 3450 added.
+[Not loop] Nearest distance: 0.620924 btn 3450 and 1281.
+posegraph odom node 3451 added.
+posegraph odom node 3452 added.
+posegraph odom node 3453 added.
+posegraph odom node 3454 added.
+posegraph odom node 3455 added.
+posegraph odom node 3456 added.
+posegraph odom node 3457 added.
+posegraph odom node 3458 added.
+posegraph odom node 3459 added.
+posegraph odom node 3460 added.
+[Not loop] Nearest distance: 0.611717 btn 3460 and 820.
+posegraph odom node 3461 added.
+posegraph odom node 3462 added.
+posegraph odom node 3463 added.
+posegraph odom node 3464 added.
+posegraph odom node 3465 added.
+posegraph odom node 3466 added.
+posegraph odom node 3467 added.
+posegraph odom node 3468 added.
+posegraph odom node 3469 added.
+posegraph odom node 3470 added.
+[Not loop] Nearest distance: 0.601784 btn 3470 and 2449.
+posegraph odom node 3471 added.
+posegraph odom node 3472 added.
+posegraph odom node 3473 added.
+posegraph odom node 3474 added.
+posegraph odom node 3475 added.
+posegraph odom node 3476 added.
+posegraph odom node 3477 added.
+posegraph odom node 3478 added.
+posegraph odom node 3479 added.
+posegraph odom node 3480 added.
+[Not loop] Nearest distance: 0.515947 btn 3480 and 2238.
+posegraph odom node 3481 added.
+posegraph odom node 3482 added.
+posegraph odom node 3483 added.
+posegraph odom node 3484 added.
+posegraph odom node 3485 added.
+posegraph odom node 3486 added.
+posegraph odom node 3487 added.
+posegraph odom node 3488 added.
+posegraph odom node 3489 added.
+posegraph odom node 3490 added.
+[Not loop] Nearest distance: 0.408438 btn 3490 and 2237.
+posegraph odom node 3491 added.
+posegraph odom node 3492 added.
+posegraph odom node 3493 added.
+posegraph odom node 3494 added.
+posegraph odom node 3495 added.
+posegraph odom node 3496 added.
+posegraph odom node 3497 added.
+posegraph odom node 3498 added.
+posegraph odom node 3499 added.
+posegraph odom node 3500 added.
+[Not loop] Nearest distance: 0.442428 btn 3500 and 2029.
+running isam2 optimization ...
+posegraph odom node 3501 added.
+posegraph odom node 3502 added.
+posegraph odom node 3503 added.
+posegraph odom node 3504 added.
+posegraph odom node 3505 added.
+posegraph odom node 3506 added.
+posegraph odom node 3507 added.
+posegraph odom node 3508 added.
+posegraph odom node 3509 added.
+posegraph odom node 3510 added.
+[Not loop] Nearest distance: 0.484581 btn 3510 and 2049.
+posegraph odom node 3511 added.
+posegraph odom node 3512 added.
+posegraph odom node 3513 added.
+posegraph odom node 3514 added.
+posegraph odom node 3515 added.
+posegraph odom node 3516 added.
+posegraph odom node 3517 added.
+posegraph odom node 3518 added.
+posegraph odom node 3519 added.
+posegraph odom node 3520 added.
+[Not loop] Nearest distance: 0.435037 btn 3520 and 2176.
+posegraph odom node 3521 added.
+posegraph odom node 3522 added.
+posegraph odom node 3523 added.
+posegraph odom node 3524 added.
+posegraph odom node 3525 added.
+posegraph odom node 3526 added.
+posegraph odom node 3527 added.
+posegraph odom node 3528 added.
+posegraph odom node 3529 added.
+posegraph odom node 3530 added.
+[Not loop] Nearest distance: 0.496078 btn 3530 and 2257.
+posegraph odom node 3531 added.
+posegraph odom node 3532 added.
+posegraph odom node 3533 added.
+posegraph odom node 3534 added.
+posegraph odom node 3535 added.
+posegraph odom node 3536 added.
+posegraph odom node 3537 added.
+posegraph odom node 3538 added.
+posegraph odom node 3539 added.
+posegraph odom node 3540 added.
+[Not loop] Nearest distance: 0.430483 btn 3540 and 2213.
+posegraph odom node 3541 added.
+posegraph odom node 3542 added.
+posegraph odom node 3543 added.
+posegraph odom node 3544 added.
+posegraph odom node 3545 added.
+posegraph odom node 3546 added.
+posegraph odom node 3547 added.
+posegraph odom node 3548 added.
+posegraph odom node 3549 added.
+posegraph odom node 3550 added.
+[Not loop] Nearest distance: 0.37344 btn 3550 and 2010.
+posegraph odom node 3551 added.
+posegraph odom node 3552 added.
+posegraph odom node 3553 added.
+posegraph odom node 3554 added.
+posegraph odom node 3555 added.
+posegraph odom node 3556 added.
+posegraph odom node 3557 added.
+posegraph odom node 3558 added.
+posegraph odom node 3559 added.
+posegraph odom node 3560 added.
+[Not loop] Nearest distance: 0.498594 btn 3560 and 2195.
+posegraph odom node 3561 added.
+posegraph odom node 3562 added.
+posegraph odom node 3563 added.
+posegraph odom node 3564 added.
+posegraph odom node 3565 added.
+posegraph odom node 3566 added.
+posegraph odom node 3567 added.
+posegraph odom node 3568 added.
+posegraph odom node 3569 added.
+posegraph odom node 3570 added.
+[Not loop] Nearest distance: 0.534877 btn 3570 and 700.
+posegraph odom node 3571 added.
+posegraph odom node 3572 added.
+posegraph odom node 3573 added.
+posegraph odom node 3574 added.
+posegraph odom node 3575 added.
+posegraph odom node 3576 added.
+posegraph odom node 3577 added.
+posegraph odom node 3578 added.
+posegraph odom node 3579 added.
+posegraph odom node 3580 added.
+[Not loop] Nearest distance: 0.555799 btn 3580 and 2535.
+posegraph odom node 3581 added.
+posegraph odom node 3582 added.
+posegraph odom node 3583 added.
+posegraph odom node 3584 added.
+posegraph odom node 3585 added.
+posegraph odom node 3586 added.
+posegraph odom node 3587 added.
+posegraph odom node 3588 added.
+posegraph odom node 3589 added.
+posegraph odom node 3590 added.
+[Not loop] Nearest distance: 0.425242 btn 3590 and 2471.
+posegraph odom node 3591 added.
+posegraph odom node 3592 added.
+posegraph odom node 3593 added.
+posegraph odom node 3594 added.
+posegraph odom node 3595 added.
+posegraph odom node 3596 added.
+posegraph odom node 3597 added.
+posegraph odom node 3598 added.
+posegraph odom node 3599 added.
+posegraph odom node 3600 added.
+[Not loop] Nearest distance: 0.554307 btn 3600 and 2400.
+running isam2 optimization ...
+posegraph odom node 3601 added.
+posegraph odom node 3602 added.
+posegraph odom node 3603 added.
+posegraph odom node 3604 added.
+posegraph odom node 3605 added.
+posegraph odom node 3606 added.
+posegraph odom node 3607 added.
+posegraph odom node 3608 added.
+posegraph odom node 3609 added.
+posegraph odom node 3610 added.
+[Not loop] Nearest distance: 0.459061 btn 3610 and 3252.
+posegraph odom node 3611 added.
+posegraph odom node 3612 added.
+posegraph odom node 3613 added.
+posegraph odom node 3614 added.
+posegraph odom node 3615 added.
+posegraph odom node 3616 added.
+posegraph odom node 3617 added.
+posegraph odom node 3618 added.
+posegraph odom node 3619 added.
+posegraph odom node 3620 added.
+[Not loop] Nearest distance: 0.568796 btn 3620 and 2333.
+posegraph odom node 3621 added.
+posegraph odom node 3622 added.
+posegraph odom node 3623 added.
+posegraph odom node 3624 added.
+posegraph odom node 3625 added.
+posegraph odom node 3626 added.
+posegraph odom node 3627 added.
+posegraph odom node 3628 added.
+posegraph odom node 3629 added.
+posegraph odom node 3630 added.
+[Not loop] Nearest distance: 0.423613 btn 3630 and 2224.
+posegraph odom node 3631 added.
+posegraph odom node 3632 added.
+posegraph odom node 3633 added.
+posegraph odom node 3634 added.
+posegraph odom node 3635 added.
+posegraph odom node 3636 added.
+posegraph odom node 3637 added.
+posegraph odom node 3638 added.
+posegraph odom node 3639 added.
+posegraph odom node 3640 added.
+[Not loop] Nearest distance: 0.472343 btn 3640 and 2222.
+posegraph odom node 3641 added.
+posegraph odom node 3642 added.
+posegraph odom node 3643 added.
+posegraph odom node 3644 added.
+posegraph odom node 3645 added.
+posegraph odom node 3646 added.
+posegraph odom node 3647 added.
+posegraph odom node 3648 added.
+posegraph odom node 3649 added.
+posegraph odom node 3650 added.
+[Not loop] Nearest distance: 0.491837 btn 3650 and 2256.
+posegraph odom node 3651 added.
+posegraph odom node 3652 added.
+posegraph odom node 3653 added.
+posegraph odom node 3654 added.
+posegraph odom node 3655 added.
+posegraph odom node 3656 added.
+posegraph odom node 3657 added.
+posegraph odom node 3658 added.
+posegraph odom node 3659 added.
+posegraph odom node 3660 added.
+[Not loop] Nearest distance: 0.448238 btn 3660 and 2154.
+posegraph odom node 3661 added.
+posegraph odom node 3662 added.
+posegraph odom node 3663 added.
+posegraph odom node 3664 added.
+posegraph odom node 3665 added.
+posegraph odom node 3666 added.
+posegraph odom node 3667 added.
+posegraph odom node 3668 added.
+posegraph odom node 3669 added.
+posegraph odom node 3670 added.
+[Not loop] Nearest distance: 0.475399 btn 3670 and 2200.
+posegraph odom node 3671 added.
+posegraph odom node 3672 added.
+posegraph odom node 3673 added.
+posegraph odom node 3674 added.
+posegraph odom node 3675 added.
+posegraph odom node 3676 added.
+posegraph odom node 3677 added.
+posegraph odom node 3678 added.
+posegraph odom node 3679 added.
+posegraph odom node 3680 added.
+[Not loop] Nearest distance: 0.501826 btn 3680 and 2227.
+posegraph odom node 3681 added.
+posegraph odom node 3682 added.
+posegraph odom node 3683 added.
+posegraph odom node 3684 added.
+posegraph odom node 3685 added.
+posegraph odom node 3686 added.
+posegraph odom node 3687 added.
+posegraph odom node 3688 added.
+posegraph odom node 3689 added.
+posegraph odom node 3690 added.
+[Not loop] Nearest distance: 0.509151 btn 3690 and 2192.
+posegraph odom node 3691 added.
+posegraph odom node 3692 added.
+posegraph odom node 3693 added.
+posegraph odom node 3694 added.
+posegraph odom node 3695 added.
+posegraph odom node 3696 added.
+posegraph odom node 3697 added.
+posegraph odom node 3698 added.
+posegraph odom node 3699 added.
+posegraph odom node 3700 added.
+[Not loop] Nearest distance: 0.470012 btn 3700 and 574.
+running isam2 optimization ...
+posegraph odom node 3701 added.
+posegraph odom node 3702 added.
+posegraph odom node 3703 added.
+posegraph odom node 3704 added.
+posegraph odom node 3705 added.
+posegraph odom node 3706 added.
+posegraph odom node 3707 added.
+posegraph odom node 3708 added.
+posegraph odom node 3709 added.
+posegraph odom node 3710 added.
+[Not loop] Nearest distance: 0.560633 btn 3710 and 2262.
+posegraph odom node 3711 added.
+posegraph odom node 3712 added.
+posegraph odom node 3713 added.
+posegraph odom node 3714 added.
+posegraph odom node 3715 added.
+posegraph odom node 3716 added.
+posegraph odom node 3717 added.
+posegraph odom node 3718 added.
+posegraph odom node 3719 added.
+posegraph odom node 3720 added.
+[Not loop] Nearest distance: 0.502615 btn 3720 and 2361.
+posegraph odom node 3721 added.
+posegraph odom node 3722 added.
+posegraph odom node 3723 added.
+posegraph odom node 3724 added.
+posegraph odom node 3725 added.
+posegraph odom node 3726 added.
+posegraph odom node 3727 added.
+posegraph odom node 3728 added.
+posegraph odom node 3729 added.
+posegraph odom node 3730 added.
+[Not loop] Nearest distance: 0.580121 btn 3730 and 1400.
+posegraph odom node 3731 added.
+posegraph odom node 3732 added.
+posegraph odom node 3733 added.
+posegraph odom node 3734 added.
+posegraph odom node 3735 added.
+posegraph odom node 3736 added.
+posegraph odom node 3737 added.
+posegraph odom node 3738 added.
+posegraph odom node 3739 added.
+posegraph odom node 3740 added.
+[Not loop] Nearest distance: 0.608173 btn 3740 and 1489.
+posegraph odom node 3741 added.
+posegraph odom node 3742 added.
+posegraph odom node 3743 added.
+posegraph odom node 3744 added.
+posegraph odom node 3745 added.
+posegraph odom node 3746 added.
+posegraph odom node 3747 added.
+posegraph odom node 3748 added.
+posegraph odom node 3749 added.
+posegraph odom node 3750 added.
+[Not loop] Nearest distance: 0.518459 btn 3750 and 806.
+posegraph odom node 3751 added.
+posegraph odom node 3752 added.
+posegraph odom node 3753 added.
+posegraph odom node 3754 added.
+posegraph odom node 3755 added.
+posegraph odom node 3756 added.
+posegraph odom node 3757 added.
+posegraph odom node 3758 added.
+posegraph odom node 3759 added.
+posegraph odom node 3760 added.
+[Not loop] Nearest distance: 0.47154 btn 3760 and 804.
+posegraph odom node 3761 added.
+posegraph odom node 3762 added.
+posegraph odom node 3763 added.
+posegraph odom node 3764 added.
+posegraph odom node 3765 added.
+posegraph odom node 3766 added.
+posegraph odom node 3767 added.
+posegraph odom node 3768 added.
+posegraph odom node 3769 added.
+posegraph odom node 3770 added.
+[Not loop] Nearest distance: 0.565879 btn 3770 and 2779.
+posegraph odom node 3771 added.
+posegraph odom node 3772 added.
+posegraph odom node 3773 added.
+posegraph odom node 3774 added.
+posegraph odom node 3775 added.
+posegraph odom node 3776 added.
+posegraph odom node 3777 added.
+posegraph odom node 3778 added.
+posegraph odom node 3779 added.
+posegraph odom node 3780 added.
+[Not loop] Nearest distance: 0.622326 btn 3780 and 1139.
+posegraph odom node 3781 added.
+posegraph odom node 3782 added.
+posegraph odom node 3783 added.
+posegraph odom node 3784 added.
+posegraph odom node 3785 added.
+posegraph odom node 3786 added.
+posegraph odom node 3787 added.
+posegraph odom node 3788 added.
+posegraph odom node 3789 added.
+posegraph odom node 3790 added.
+[Not loop] Nearest distance: 0.533876 btn 3790 and 1122.
+posegraph odom node 3791 added.
+posegraph odom node 3792 added.
+posegraph odom node 3793 added.
+posegraph odom node 3794 added.
+posegraph odom node 3795 added.
+posegraph odom node 3796 added.
+posegraph odom node 3797 added.
+posegraph odom node 3798 added.
+posegraph odom node 3799 added.
+posegraph odom node 3800 added.
+[Not loop] Nearest distance: 0.51337 btn 3800 and 2257.
+running isam2 optimization ...
+posegraph odom node 3801 added.
+posegraph odom node 3802 added.
+posegraph odom node 3803 added.
+posegraph odom node 3804 added.
+posegraph odom node 3805 added.
+posegraph odom node 3806 added.
+posegraph odom node 3807 added.
+posegraph odom node 3808 added.
+posegraph odom node 3809 added.
+posegraph odom node 3810 added.
+[Not loop] Nearest distance: 0.543108 btn 3810 and 682.
+posegraph odom node 3811 added.
+posegraph odom node 3812 added.
+posegraph odom node 3813 added.
+posegraph odom node 3814 added.
+posegraph odom node 3815 added.
+posegraph odom node 3816 added.
+posegraph odom node 3817 added.
+posegraph odom node 3818 added.
+posegraph odom node 3819 added.
+posegraph odom node 3820 added.
+[Not loop] Nearest distance: 0.546659 btn 3820 and 2291.
+posegraph odom node 3821 added.
+posegraph odom node 3822 added.
+posegraph odom node 3823 added.
+posegraph odom node 3824 added.
+posegraph odom node 3825 added.
+posegraph odom node 3826 added.
+posegraph odom node 3827 added.
+posegraph odom node 3828 added.
+posegraph odom node 3829 added.
+posegraph odom node 3830 added.
+[Not loop] Nearest distance: 0.521402 btn 3830 and 2257.
+posegraph odom node 3831 added.
+posegraph odom node 3832 added.
+posegraph odom node 3833 added.
+posegraph odom node 3834 added.
+posegraph odom node 3835 added.
+posegraph odom node 3836 added.
+posegraph odom node 3837 added.
+posegraph odom node 3838 added.
+posegraph odom node 3839 added.
+posegraph odom node 3840 added.
+[Not loop] Nearest distance: 0.515655 btn 3840 and 954.
+posegraph odom node 3841 added.
+posegraph odom node 3842 added.
+posegraph odom node 3843 added.
+posegraph odom node 3844 added.
+posegraph odom node 3845 added.
+posegraph odom node 3846 added.
+posegraph odom node 3847 added.
+posegraph odom node 3848 added.
+posegraph odom node 3849 added.
+posegraph odom node 3850 added.
+[Not loop] Nearest distance: 0.518074 btn 3850 and 1355.
+posegraph odom node 3851 added.
+posegraph odom node 3852 added.
+posegraph odom node 3853 added.
+posegraph odom node 3854 added.
+posegraph odom node 3855 added.
+posegraph odom node 3856 added.
+posegraph odom node 3857 added.
+posegraph odom node 3858 added.
+posegraph odom node 3859 added.
+posegraph odom node 3860 added.
+[Not loop] Nearest distance: 0.502995 btn 3860 and 1084.
+posegraph odom node 3861 added.
+posegraph odom node 3862 added.
+posegraph odom node 3863 added.
+posegraph odom node 3864 added.
+posegraph odom node 3865 added.
+posegraph odom node 3866 added.
+posegraph odom node 3867 added.
+posegraph odom node 3868 added.
+posegraph odom node 3869 added.
+posegraph odom node 3870 added.
+[Not loop] Nearest distance: 0.48782 btn 3870 and 1513.
+posegraph odom node 3871 added.
+posegraph odom node 3872 added.
+posegraph odom node 3873 added.
+posegraph odom node 3874 added.
+posegraph odom node 3875 added.
+posegraph odom node 3876 added.
+posegraph odom node 3877 added.
+posegraph odom node 3878 added.
+posegraph odom node 3879 added.
+posegraph odom node 3880 added.
+[Not loop] Nearest distance: 0.521517 btn 3880 and 3589.
+posegraph odom node 3881 added.
+posegraph odom node 3882 added.
+posegraph odom node 3883 added.
+posegraph odom node 3884 added.
+posegraph odom node 3885 added.
+posegraph odom node 3886 added.
+posegraph odom node 3887 added.
+posegraph odom node 3888 added.
+posegraph odom node 3889 added.
+posegraph odom node 3890 added.
+[Not loop] Nearest distance: 0.473944 btn 3890 and 524.
+posegraph odom node 3891 added.
+posegraph odom node 3892 added.
+posegraph odom node 3893 added.
+posegraph odom node 3894 added.
+posegraph odom node 3895 added.
+posegraph odom node 3896 added.
+posegraph odom node 3897 added.
+posegraph odom node 3898 added.
+posegraph odom node 3899 added.
+posegraph odom node 3900 added.
+[Not loop] Nearest distance: 0.49194 btn 3900 and 663.
+running isam2 optimization ...
+posegraph odom node 3901 added.
+posegraph odom node 3902 added.
+posegraph odom node 3903 added.
+posegraph odom node 3904 added.
+posegraph odom node 3905 added.
+posegraph odom node 3906 added.
+posegraph odom node 3907 added.
+posegraph odom node 3908 added.
+posegraph odom node 3909 added.
+posegraph odom node 3910 added.
+[Not loop] Nearest distance: 0.465791 btn 3910 and 2079.
+posegraph odom node 3911 added.
+posegraph odom node 3912 added.
+posegraph odom node 3913 added.
+posegraph odom node 3914 added.
+posegraph odom node 3915 added.
+posegraph odom node 3916 added.
+posegraph odom node 3917 added.
+posegraph odom node 3918 added.
+posegraph odom node 3919 added.
+posegraph odom node 3920 added.
+[Not loop] Nearest distance: 0.409743 btn 3920 and 565.
+posegraph odom node 3921 added.
+posegraph odom node 3922 added.
+posegraph odom node 3923 added.
+posegraph odom node 3924 added.
+posegraph odom node 3925 added.
+posegraph odom node 3926 added.
+posegraph odom node 3927 added.
+posegraph odom node 3928 added.
+posegraph odom node 3929 added.
+posegraph odom node 3930 added.
+[Not loop] Nearest distance: 0.463383 btn 3930 and 640.
+posegraph odom node 3931 added.
+posegraph odom node 3932 added.
+posegraph odom node 3933 added.
+posegraph odom node 3934 added.
+posegraph odom node 3935 added.
+posegraph odom node 3936 added.
+posegraph odom node 3937 added.
+posegraph odom node 3938 added.
+posegraph odom node 3939 added.
+posegraph odom node 3940 added.
+[Not loop] Nearest distance: 0.514436 btn 3940 and 2108.
+posegraph odom node 3941 added.
+posegraph odom node 3942 added.
+posegraph odom node 3943 added.
+posegraph odom node 3944 added.
+posegraph odom node 3945 added.
+posegraph odom node 3946 added.
+posegraph odom node 3947 added.
+posegraph odom node 3948 added.
+posegraph odom node 3949 added.
+posegraph odom node 3950 added.
+[Not loop] Nearest distance: 0.499639 btn 3950 and 2046.
+posegraph odom node 3951 added.
+posegraph odom node 3952 added.
+posegraph odom node 3953 added.
+posegraph odom node 3954 added.
+posegraph odom node 3955 added.
+posegraph odom node 3956 added.
+posegraph odom node 3957 added.
+posegraph odom node 3958 added.
+posegraph odom node 3959 added.
+posegraph odom node 3960 added.
+[Not loop] Nearest distance: 0.545279 btn 3960 and 282.
+posegraph odom node 3961 added.
+posegraph odom node 3962 added.
+posegraph odom node 3963 added.
+posegraph odom node 3964 added.
+posegraph odom node 3965 added.
+posegraph odom node 3966 added.
+posegraph odom node 3967 added.
+posegraph odom node 3968 added.
+posegraph odom node 3969 added.
+posegraph odom node 3970 added.
+[Not loop] Nearest distance: 0.561067 btn 3970 and 3764.
+posegraph odom node 3971 added.
+posegraph odom node 3972 added.
+posegraph odom node 3973 added.
+posegraph odom node 3974 added.
+posegraph odom node 3975 added.
+posegraph odom node 3976 added.
+posegraph odom node 3977 added.
+posegraph odom node 3978 added.
+posegraph odom node 3979 added.
+posegraph odom node 3980 added.
+[Not loop] Nearest distance: 0.575831 btn 3980 and 156.
+posegraph odom node 3981 added.
+posegraph odom node 3982 added.
+posegraph odom node 3983 added.
+posegraph odom node 3984 added.
+posegraph odom node 3985 added.
+posegraph odom node 3986 added.
+posegraph odom node 3987 added.
+posegraph odom node 3988 added.
+posegraph odom node 3989 added.
+posegraph odom node 3990 added.
+[Not loop] Nearest distance: 0.546634 btn 3990 and 416.
+posegraph odom node 3991 added.
+posegraph odom node 3992 added.
+posegraph odom node 3993 added.
+posegraph odom node 3994 added.
+posegraph odom node 3995 added.
+posegraph odom node 3996 added.
+posegraph odom node 3997 added.
+posegraph odom node 3998 added.
+posegraph odom node 3999 added.
+posegraph odom node 4000 added.
+[Not loop] Nearest distance: 0.587606 btn 4000 and 196.
+running isam2 optimization ...
+posegraph odom node 4001 added.
+posegraph odom node 4002 added.
+posegraph odom node 4003 added.
+posegraph odom node 4004 added.
+posegraph odom node 4005 added.
+posegraph odom node 4006 added.
+posegraph odom node 4007 added.
+posegraph odom node 4008 added.
+posegraph odom node 4009 added.
+posegraph odom node 4010 added.
+[Not loop] Nearest distance: 0.548411 btn 4010 and 324.
+posegraph odom node 4011 added.
+posegraph odom node 4012 added.
+posegraph odom node 4013 added.
+posegraph odom node 4014 added.
+posegraph odom node 4015 added.
+posegraph odom node 4016 added.
+posegraph odom node 4017 added.
+posegraph odom node 4018 added.
+posegraph odom node 4019 added.
+posegraph odom node 4020 added.
+[Not loop] Nearest distance: 0.549206 btn 4020 and 325.
+posegraph odom node 4021 added.
+posegraph odom node 4022 added.
+posegraph odom node 4023 added.
+posegraph odom node 4024 added.
+posegraph odom node 4025 added.
+posegraph odom node 4026 added.
+posegraph odom node 4027 added.
+posegraph odom node 4028 added.
+posegraph odom node 4029 added.
+posegraph odom node 4030 added.
+[Not loop] Nearest distance: 0.558158 btn 4030 and 194.
+posegraph odom node 4031 added.
+posegraph odom node 4032 added.
+posegraph odom node 4033 added.
+posegraph odom node 4034 added.
+posegraph odom node 4035 added.
+posegraph odom node 4036 added.
+posegraph odom node 4037 added.
+posegraph odom node 4038 added.
+posegraph odom node 4039 added.
+posegraph odom node 4040 added.
+[Not loop] Nearest distance: 0.560652 btn 4040 and 194.
+posegraph odom node 4041 added.
+posegraph odom node 4042 added.
+posegraph odom node 4043 added.
+posegraph odom node 4044 added.
+posegraph odom node 4045 added.
+posegraph odom node 4046 added.
+posegraph odom node 4047 added.
+posegraph odom node 4048 added.
+posegraph odom node 4049 added.
+posegraph odom node 4050 added.
+[Not loop] Nearest distance: 0.54961 btn 4050 and 325.
+posegraph odom node 4051 added.
+posegraph odom node 4052 added.
+posegraph odom node 4053 added.
+posegraph odom node 4054 added.
+posegraph odom node 4055 added.
+posegraph odom node 4056 added.
+posegraph odom node 4057 added.
+posegraph odom node 4058 added.
+posegraph odom node 4059 added.
+posegraph odom node 4060 added.
+[Not loop] Nearest distance: 0.603695 btn 4060 and 1804.
+posegraph odom node 4061 added.
+posegraph odom node 4062 added.
+posegraph odom node 4063 added.
+posegraph odom node 4064 added.
+posegraph odom node 4065 added.
+posegraph odom node 4066 added.
+posegraph odom node 4067 added.
+posegraph odom node 4068 added.
+posegraph odom node 4069 added.
+posegraph odom node 4070 added.
+[Not loop] Nearest distance: 0.525959 btn 4070 and 1690.
+running isam2 optimization ...

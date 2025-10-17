@@ -269,6 +269,12 @@ void SCManager::setMaximumRadius(double _max_r)
     PC_MAX_RADIUS = _max_r;
 } // SCManager::setMaximumRadius
 
+void SCManager::setSectorRingSize(int _sector, int _ring)
+{
+    PC_NUM_RING = _ring;
+    PC_NUM_SECTOR = _sector;
+}
+
 std::pair<int, float> SCManager::detectLoopClosureIDBetweenSession (std::vector<float>& _curr_key, Eigen::MatrixXd& _curr_desc)
 {
     int loop_id { -1 }; // init with -1, -1 means no loop (== LeGO-LOAM's variable "closestHistoryFrameID")
@@ -409,6 +415,7 @@ std::pair<int, float> SCManager::detectLoopClosureID ( void )
     
         // std::cerr.precision(3); 
         *logFile_ << "[Loop found] Nearest distance: " << min_dist << " btn " << polarcontexts_.size()-1 << " and " << nn_idx << "." << std::endl;
+        *loopFile_ << polarcontexts_.size()-1 << " " << nn_idx << " " << min_dist << std::endl;
         // cout << "[Loop found] yaw diff: " << nn_align * PC_UNIT_SECTORANGLE << " deg." << endl;
     }
     else
@@ -429,6 +436,11 @@ std::pair<int, float> SCManager::detectLoopClosureID ( void )
 void SCManager::setLogFile(std::ofstream& logFile)
 {
     logFile_ = &logFile;
+}
+
+void SCManager::setLoopFile(std::ofstream& loopFile)
+{
+    loopFile_ = &loopFile;
 }
 
 // } // namespace SC2
